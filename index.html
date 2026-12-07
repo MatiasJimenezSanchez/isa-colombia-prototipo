@@ -1,0 +1,3578 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ISA Sección Colombia | Estándares, Automatización y Liderazgo en Ingeniería</title>
+</head>
+<body style="margin: 0; padding: 0; background-color: #FFFFFF;">
+
+<!-- INICIO BLOQUE WORDPRESS -->
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+
+  /* ==========================================================================
+     ENCAPSULAMIENTO ESTRICTO WORDPRESS (.isa-col-wrapper)
+     Diseño Ejecutivo Corporativo — ISA Sección Colombia
+     ========================================================================== */
+  .isa-col-wrapper {
+    /* Escala Cromática Oficial ISA (Pantone 541C) + Neutros Ejecutivos */
+    --isa-blue: #003B71;
+    --isa-blue-hover: #002D57;
+    --isa-navy: #07192E;
+    --isa-navy-mid: #0C2544;
+    --isa-blue-60: #597FA3;
+    --isa-blue-30: #A6BCCF;
+    --isa-blue-tint: #F0F5FA;
+    --isa-white: #FFFFFF;
+    --isa-surface: #F8FAFC;
+    --isa-surface-alt: #F1F5F9;
+    --isa-border: #E2E8F0;
+    --isa-border-strong: #CBD5E1;
+    --isa-black: #000000;
+    --isa-heading: #0F172A;
+    --isa-body: #334155;
+    --isa-muted: #64748B;
+
+    /* Sistema Geométrico y Elevación Estratificada */
+    --isa-radius-xs: 4px;
+    --isa-radius-sm: 6px;
+    --isa-radius-md: 10px;
+    --isa-radius-lg: 14px;
+    --isa-shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+    --isa-shadow-sm: 0 4px 12px -2px rgba(15, 23, 42, 0.06), 0 2px 4px -2px rgba(15, 23, 42, 0.04);
+    --isa-shadow-md: 0 12px 28px -6px rgba(0, 59, 113, 0.12), 0 4px 10px -3px rgba(15, 23, 42, 0.05);
+    --isa-shadow-lg: 0 24px 48px -12px rgba(7, 25, 46, 0.22);
+    --isa-ease: 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+    color: var(--isa-body);
+    background-color: var(--isa-white);
+    line-height: 1.6;
+    font-size: 16px;
+    width: 100%;
+    position: relative;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  .isa-col-wrapper,
+  .isa-col-wrapper *,
+  .isa-col-wrapper *::before,
+  .isa-col-wrapper *::after {
+    box-sizing: border-box;
+  }
+
+  .isa-col-wrapper h1,
+  .isa-col-wrapper h2,
+  .isa-col-wrapper h3,
+  .isa-col-wrapper h4,
+  .isa-col-wrapper p,
+  .isa-col-wrapper ul,
+  .isa-col-wrapper li,
+  .isa-col-wrapper figure {
+    margin: 0;
+    padding: 0;
+  }
+
+  .isa-col-wrapper h1,
+  .isa-col-wrapper h2,
+  .isa-col-wrapper h3,
+  .isa-col-wrapper h4 {
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+    color: var(--isa-heading);
+    letter-spacing: -0.025em;
+    line-height: 1.18;
+  }
+
+  .isa-col-wrapper ul {
+    list-style: none;
+  }
+
+  .isa-col-wrapper a {
+    color: inherit;
+    text-decoration: none;
+    transition: color var(--isa-ease), background-color var(--isa-ease), border-color var(--isa-ease), transform var(--isa-ease), box-shadow var(--isa-ease);
+  }
+
+  .isa-col-wrapper img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+
+  .isa-col-wrapper button,
+  .isa-col-wrapper input {
+    font-family: inherit;
+  }
+
+  .isa-col-wrapper button {
+    cursor: pointer;
+    border: none;
+    background: none;
+    padding: 0;
+  }
+
+  .isa-col-wrapper .isa-icon {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    stroke: currentColor;
+    stroke-width: 1.75;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    fill: none;
+  }
+
+  .isa-col-wrapper .isa-icon-sm {
+    width: 14px;
+    height: 14px;
+  }
+
+  .isa-col-wrapper .isa-icon-lg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .isa-col-wrapper .isa-tabular {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Contenedor Maestro */
+  .isa-col-wrapper .isa-container {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 28px;
+  }
+
+  /* Animaciones progresivas de scroll (seguras si JS no corre en editor WP) */
+  .isa-col-wrapper.isa-js-ready .isa-reveal {
+    opacity: 0;
+    transform: translateY(12px);
+    transition: opacity 0.55s cubic-bezier(0.16, 1, 0.3, 1), transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .isa-col-wrapper.isa-js-ready .isa-reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .isa-col-wrapper.isa-js-ready .isa-reveal {
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
+  }
+
+  /* Fallback arquitectónico elegante para todas las fotografías (Online / Offline) */
+  .isa-col-wrapper .isa-media-shell {
+    position: relative;
+    overflow: hidden;
+    background-color: var(--isa-navy-mid);
+    background-image:
+      radial-gradient(circle at 80% 20%, rgba(89, 127, 163, 0.35), transparent 55%),
+      linear-gradient(135deg, #07192E 0%, #003B71 100%);
+  }
+
+  .isa-col-wrapper .isa-media-shell::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(to right, rgba(166, 188, 207, 0.09) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(166, 188, 207, 0.09) 1px, transparent 1px);
+    background-size: 24px 24px;
+    pointer-events: none;
+  }
+
+  .isa-col-wrapper .isa-media-shell img {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease;
+  }
+
+  /* Sistema de Botones Ejecutivos */
+  .isa-col-wrapper .isa-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 22px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    border-radius: var(--isa-radius-sm);
+    transition: all var(--isa-ease);
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+
+  .isa-col-wrapper .isa-btn-primary {
+    background-color: var(--isa-blue);
+    color: var(--isa-white);
+    border: 1px solid var(--isa-blue);
+    box-shadow: 0 1px 2px rgba(0, 59, 113, 0.2);
+  }
+
+  .isa-col-wrapper .isa-btn-primary:hover {
+    background-color: var(--isa-blue-hover);
+    border-color: var(--isa-blue-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(0, 59, 113, 0.22);
+  }
+
+  .isa-col-wrapper .isa-btn-secondary {
+    background-color: var(--isa-white);
+    color: var(--isa-heading);
+    border: 1px solid var(--isa-border-strong);
+    box-shadow: var(--isa-shadow-xs);
+  }
+
+  .isa-col-wrapper .isa-btn-secondary:hover {
+    border-color: var(--isa-blue);
+    color: var(--isa-blue);
+    background-color: var(--isa-blue-tint);
+    transform: translateY(-1px);
+  }
+
+  .isa-col-wrapper .isa-btn-white {
+    background-color: var(--isa-white);
+    color: var(--isa-navy);
+    border: 1px solid var(--isa-white);
+  }
+
+  .isa-col-wrapper .isa-btn-white:hover {
+    background-color: var(--isa-blue-tint);
+    border-color: var(--isa-blue-tint);
+    transform: translateY(-1px);
+  }
+
+  .isa-col-wrapper .isa-btn-ghost-light {
+    background-color: rgba(255, 255, 255, 0.06);
+    color: var(--isa-white);
+    border: 1px solid rgba(166, 188, 207, 0.35);
+  }
+
+  .isa-col-wrapper .isa-btn-ghost-light:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+    border-color: var(--isa-white);
+  }
+
+  .isa-col-wrapper .isa-btn-sm {
+    padding: 9px 15px;
+    font-size: 0.83rem;
+  }
+
+  /* Secciones y Cabeceras Editoriales */
+  .isa-col-wrapper .isa-section {
+    padding: 92px 0;
+  }
+
+  .isa-col-wrapper .isa-section-alt {
+    background-color: var(--isa-surface);
+    border-top: 1px solid var(--isa-border);
+    border-bottom: 1px solid var(--isa-border);
+  }
+
+  .isa-col-wrapper .isa-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.74rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--isa-blue);
+    margin-bottom: 12px;
+  }
+
+  .isa-col-wrapper .isa-eyebrow::before {
+    content: '';
+    width: 18px;
+    height: 2px;
+    background-color: var(--isa-blue);
+    border-radius: 2px;
+  }
+
+  .isa-col-wrapper .isa-section-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 24px;
+    margin-bottom: 44px;
+  }
+
+  .isa-col-wrapper .isa-section-title {
+    font-size: clamp(1.75rem, 2.6vw, 2.35rem);
+    font-weight: 800;
+    color: var(--isa-heading);
+    max-width: 680px;
+  }
+
+  .isa-col-wrapper .isa-section-lead {
+    font-size: 1.02rem;
+    color: var(--isa-muted);
+    max-width: 620px;
+    margin-top: 10px;
+  }
+
+  /* ==========================================================================
+     1. BARRA UTILITARIA EJECUTIVA
+     ========================================================================== */
+  .isa-col-wrapper .isa-topbar {
+    background-color: var(--isa-navy);
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.78rem;
+    border-bottom: 1px solid rgba(166, 188, 207, 0.14);
+  }
+
+  .isa-col-wrapper .isa-topbar-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 38px;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .isa-col-wrapper .isa-topbar-id {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--isa-blue-30);
+    font-weight: 500;
+    letter-spacing: 0.01em;
+  }
+
+  .isa-col-wrapper .isa-topbar-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #38BDF8;
+  }
+
+  .isa-col-wrapper .isa-topbar-links {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    flex-wrap: wrap;
+  }
+
+  .isa-col-wrapper .isa-topbar-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    color: rgba(255, 255, 255, 0.85);
+    font-weight: 500;
+  }
+
+  .isa-col-wrapper .isa-topbar-links a:hover {
+    color: var(--isa-white);
+  }
+
+  /* ==========================================================================
+     2. HEADER Y LOGOTIPO OFICIAL ISA (RESPETO ESTRICTO DE CLEAR SPACE >= 1/2x)
+     ========================================================================== */
+  .isa-col-wrapper .isa-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--isa-border);
+  }
+
+  .isa-col-wrapper .isa-header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 86px;
+    gap: 16px;
+  }
+
+  .isa-col-wrapper .isa-brand {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    padding: 8px 0;
+  }
+
+  /* Altura de letras "ISA" = 20px -> Clear space mínimo 1/2x = 10px en los 4 lados */
+  .isa-col-wrapper .isa-brand-mark {
+    padding: 10px 14px 10px 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .isa-col-wrapper .isa-brand-divider {
+    width: 1px;
+    height: 36px;
+    background-color: var(--isa-border-strong);
+    margin-right: 14px;
+  }
+
+  .isa-col-wrapper .isa-brand-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    line-height: 1.15;
+  }
+
+  .isa-col-wrapper .isa-brand-sub {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--isa-muted);
+  }
+
+  .isa-col-wrapper .isa-brand-country {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 1.02rem;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    color: var(--isa-blue);
+  }
+
+  .isa-col-wrapper .isa-nav {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+  }
+
+  .isa-col-wrapper .isa-nav-item {
+    position: relative;
+  }
+
+  .isa-col-wrapper .isa-nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 10px 12px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--isa-heading);
+    border-radius: var(--isa-radius-sm);
+  }
+
+  .isa-col-wrapper .isa-nav-link:hover {
+    color: var(--isa-blue);
+    background-color: var(--isa-surface);
+  }
+
+  .isa-col-wrapper .isa-nav-pill {
+    font-size: 0.65rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    background-color: var(--isa-blue-tint);
+    color: var(--isa-blue);
+    border: 1px solid rgba(0, 59, 113, 0.16);
+    padding: 1px 6px;
+    border-radius: 999px;
+  }
+
+  .isa-col-wrapper .isa-dropdown {
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    min-width: 268px;
+    background-color: var(--isa-white);
+    border: 1px solid var(--isa-border);
+    border-radius: var(--isa-radius-md);
+    box-shadow: var(--isa-shadow-md);
+    padding: 8px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(6px);
+    transition: all var(--isa-ease);
+    z-index: 1010;
+  }
+
+  .isa-col-wrapper .isa-nav-item:hover .isa-dropdown,
+  .isa-col-wrapper .isa-nav-item:focus-within .isa-dropdown {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .isa-col-wrapper .isa-dropdown a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 9px 12px;
+    font-size: 0.84rem;
+    font-weight: 500;
+    color: var(--isa-body);
+    border-radius: var(--isa-radius-sm);
+  }
+
+  .isa-col-wrapper .isa-dropdown a:hover {
+    background-color: var(--isa-blue-tint);
+    color: var(--isa-blue);
+  }
+
+  .isa-col-wrapper .isa-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .isa-col-wrapper .isa-mobile-toggle {
+    display: none;
+    width: 42px;
+    height: 42px;
+    border: 1px solid var(--isa-border);
+    border-radius: var(--isa-radius-sm);
+    align-items: center;
+    justify-content: center;
+    color: var(--isa-heading);
+    background-color: var(--isa-white);
+  }
+
+  /* ==========================================================================
+     3. HERO EJECUTIVO INDUSTRIA 4.0
+     ========================================================================== */
+  .isa-col-wrapper .isa-hero {
+    position: relative;
+    padding: 72px 0 88px;
+    background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%);
+    border-bottom: 1px solid var(--isa-border);
+    overflow: hidden;
+  }
+
+  .isa-col-wrapper .isa-hero-bg-svg {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 62%;
+    height: 100%;
+    pointer-events: none;
+    opacity: 0.55;
+  }
+
+  .isa-col-wrapper .isa-hero-grid {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: 1.06fr 0.94fr;
+    gap: 56px;
+    align-items: center;
+  }
+
+  .isa-col-wrapper .isa-hero-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    background-color: var(--isa-blue-tint);
+    border: 1px solid rgba(0, 59, 113, 0.15);
+    border-radius: 999px;
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--isa-blue);
+    margin-bottom: 20px;
+  }
+
+  .isa-col-wrapper .isa-hero-title {
+    font-size: clamp(2.25rem, 3.8vw, 3.35rem);
+    font-weight: 800;
+    color: var(--isa-heading);
+    letter-spacing: -0.03em;
+    line-height: 1.12;
+    margin-bottom: 20px;
+  }
+
+  .isa-col-wrapper .isa-hero-title span {
+    color: var(--isa-blue);
+  }
+
+  .isa-col-wrapper .isa-hero-lead {
+    font-size: 1.08rem;
+    color: var(--isa-body);
+    max-width: 560px;
+    margin-bottom: 30px;
+    line-height: 1.65;
+  }
+
+  .isa-col-wrapper .isa-hero-ctas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 42px;
+  }
+
+  .isa-col-wrapper .isa-hero-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    padding-top: 26px;
+    border-top: 1px solid var(--isa-border);
+  }
+
+  .isa-col-wrapper .isa-stat-val {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 1.65rem;
+    font-weight: 800;
+    color: var(--isa-heading);
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+  }
+
+  .isa-col-wrapper .isa-stat-val span {
+    color: var(--isa-blue);
+  }
+
+  .isa-col-wrapper .isa-stat-lbl {
+    font-size: 0.81rem;
+    color: var(--isa-muted);
+    margin-top: 4px;
+    line-height: 1.35;
+  }
+
+  .isa-col-wrapper .isa-hero-stage {
+    position: relative;
+  }
+
+  .isa-col-wrapper .isa-hero-photo {
+    aspect-ratio: 4 / 3.1;
+    border-radius: var(--isa-radius-lg);
+    box-shadow: var(--isa-shadow-lg);
+    border: 1px solid rgba(15, 23, 42, 0.08);
+  }
+
+  .isa-col-wrapper .isa-hero-photo::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(7, 25, 46, 0.04) 40%, rgba(7, 25, 46, 0.78) 100%);
+    z-index: 2;
+    pointer-events: none;
+  }
+
+  .isa-col-wrapper .isa-hero-caption {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    z-index: 3;
+    background-color: rgba(7, 25, 46, 0.75);
+    backdrop-filter: blur(8px);
+    color: var(--isa-white);
+    font-size: 0.73rem;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .isa-col-wrapper .isa-governance-card {
+    position: relative;
+    z-index: 4;
+    margin: -42px 20px 0;
+    background-color: var(--isa-white);
+    border: 1px solid var(--isa-border);
+    border-left: 4px solid var(--isa-blue);
+    border-radius: var(--isa-radius-md);
+    padding: 18px 20px;
+    box-shadow: var(--isa-shadow-md);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .isa-col-wrapper .isa-gov-meta {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--isa-blue);
+    margin-bottom: 3px;
+  }
+
+  .isa-col-wrapper .isa-gov-headline {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--isa-heading);
+    line-height: 1.35;
+  }
+
+  /* ==========================================================================
+     4. VITRINA CORPORATIVA INTERNACIONAL DE PATROCINADORES Y COLABORADORES
+     ========================================================================== */
+  .isa-col-wrapper .isa-sponsors {
+    padding: 68px 0;
+    background-color: var(--isa-white);
+    border-bottom: 1px solid var(--isa-border);
+  }
+
+  .isa-col-wrapper .isa-tier-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 0.74rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+    color: var(--isa-muted);
+    margin-bottom: 16px;
+  }
+
+  .isa-col-wrapper .isa-tier-heading::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background-color: var(--isa-border);
+  }
+
+  .isa-col-wrapper .isa-sponsors-platinum {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 28px;
+  }
+
+  .isa-col-wrapper .isa-sponsor-tile {
+    background-color: var(--isa-surface);
+    border: 1px solid var(--isa-border);
+    border-radius: var(--isa-radius-md);
+    padding: 24px 20px 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 132px;
+    transition: all var(--isa-ease);
+  }
+
+  .isa-col-wrapper .isa-sponsor-tile svg {
+    color: #64748B;
+    transition: color var(--isa-ease), transform var(--isa-ease);
+  }
+
+  .isa-col-wrapper .isa-sponsor-tile:hover {
+    background-color: var(--isa-white);
+    border-color: var(--isa-blue);
+    box-shadow: var(--isa-shadow-sm);
+    transform: translateY(-2px);
+  }
+
+  .isa-col-wrapper .isa-sponsor-tile:hover svg {
+    color: var(--isa-blue);
+  }
+
+  .isa-col-wrapper .isa-sponsor-domain {
+    font-size: 0.74rem;
+    font-weight: 600;
+    color: var(--isa-muted);
+    margin-top: 14px;
+    padding-top: 10px;
+    border-top: 1px solid var(--isa-border);
+    width: 100%;
+    text-align: center;
+  }
+
+  .isa-col-wrapper .isa-allies-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-bottom: 32px;
+  }
+
+  .isa-col-wrapper .isa-ally-card {
+    background-color: var(--isa-white);
+    border: 1px solid var(--isa-border);
+    border-radius: var(--isa-radius-sm);
+    padding: 14px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--isa-heading);
+    transition: all var(--isa-ease);
+  }
+
+  .isa-col-wrapper .isa-ally-card span.isa-ally-type {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 500;
+    color: var(--isa-muted);
+    margin-top: 2px;
+  }
+
+  .isa-col-wrapper .isa-ally-card:hover {
+    border-color: var(--isa-blue);
+    color: var(--isa-blue);
+    background-color: var(--isa-blue-tint);
+  }
+
+  .isa-col-wrapper .isa-b2b-strip {
+    background: linear-gradient(120deg, var(--isa-navy) 0%, var(--isa-blue) 100%);
+    color: var(--isa-white);
+    border-radius: var(--isa-radius-md);
+    padding: 24px 30px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    box-shadow: var(--isa-shadow-sm);
+  }
+
+  .isa-col-wrapper .isa-b2b-strip h3 {
+    color: var(--isa-white);
+    font-size: 1.12rem;
+    margin-bottom: 4px;
+  }
+
+  .isa-col-wrapper .isa-b2b-strip p {
+    color: var(--isa-blue-30);
+    font-size: 0.88rem;
+  }
+
+  /* ==========================================================================
+     5. CAPACITACIÓN Y CERTIFICACIONES (NIVEL SAAS / CORPORATIVO + BUSCADOR)
+     ========================================================================== */
+  .isa-col-wrapper .isa-catalog-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+
+  .isa-col-wrapper .isa-tabs {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    background-color: var(--isa-white);
+    padding: 5px;
+    border-radius: var(--isa-radius-md);
+    border: 1px solid var(--isa-border);
+    box-shadow: var(--isa-shadow-xs);
+  }
+
+  .isa-col-wrapper .isa-tab-btn {
+    padding: 9px 16px;
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--isa-muted);
+    border-radius: var(--isa-radius-sm);
+    transition: all var(--isa-ease);
+  }
+
+  .isa-col-wrapper .isa-tab-btn:hover {
+    color: var(--isa-heading);
+  }
+
+  .isa-col-wrapper .isa-tab-btn.is-active {
+    background-color: var(--isa-blue);
+    color: var(--isa-white);
+  }
+
+  .isa-col-wrapper .isa-search-box {
+    position: relative;
+    flex: 1;
+    min-width: 260px;
+    max-width: 360px;
+  }
+
+  .isa-col-wrapper .isa-search-box .isa-search-icon {
+    position: absolute;
+    left: 13px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--isa-muted);
+    pointer-events: none;
+  }
+
+  .isa-col-wrapper .isa-search-input {
+    width: 100%;
+    height: 44px;
+    padding: 0 38px 0 38px;
+    font-size: 0.86rem;
+    color: var(--isa-heading);
+    background-color: var(--isa-white);
+    border: 1px solid var(--isa-border);
+    border-radius: var(--isa-radius-md);
+    box-shadow: var(--isa-shadow-xs);
+    outline: none;
+    transition: border-color var(--isa-ease), box-shadow var(--isa-ease);
+  }
+
+  .isa-col-wrapper .isa-search-input::placeholder {
+    color: #94A3B8;
+  }
+
+  .isa-col-wrapper .isa-search-input:focus {
+    border-color: var(--isa-blue);
+    box-shadow: 0 0 0 3px rgba(0, 59, 113, 0.12);
+  }
+
+  .isa-col-wrapper .isa-search-clear {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    color: var(--isa-muted);
+    background-color: var(--isa-surface-alt);
+  }
+
+  .isa-col-wrapper .isa-search-clear.is-visible {
+    display: inline-flex;
+  }
+
+  .isa-col-wrapper .isa-catalog-status {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--isa-muted);
+    margin-bottom: 18px;
+  }
+
+  .isa-col-wrapper .isa-training-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .isa-col-wrapper .isa-course-card {
+    background-color: var(--isa-white);
+    border: 1px solid var(--isa-border);
+    border-radius: var(--isa-radius-md);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: all var(--isa-ease);
+  }
+
+  .isa-col-wrapper .isa-course-card:hover {
+    border-color: var(--isa-blue);
+    box-shadow: var(--isa-shadow-sm);
+    transform: translateY(-2px);
+  }
+
+  .isa-col-wrapper .isa-course-card.is-hidden {
+    display: none;
+  }
+
+  .isa-col-wrapper .isa-course-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  .isa-col-wrapper .isa-course-icon-badge {
+    width: 38px;
+    height: 38px;
+    border-radius: var(--isa-radius-sm);
+    background-color: var(--isa-blue-tint);
+    color: var(--isa-blue);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(0, 59, 113, 0.12);
+  }
+
+  .isa-col-wrapper .isa-course-card[data-category="certificaciones"] .isa-course-icon-badge {
+    background-color: var(--isa-navy);
+    color: var(--isa-white);
+    border-color: var(--isa-navy);
+  }
+
+  .isa-col-wrapper .isa-course-tags {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .isa-col-wrapper .isa-pill-type {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 3px 8px;
+    border-radius: var(--isa-radius-xs);
+    background-color: var(--isa-surface-alt);
+    color: var(--isa-body);
+  }
+
+  .isa-col-wrapper .isa-pill-type.is-cert {
+    background-color: var(--isa-blue);
+    color: var(--isa-white);
+  }
+
+  .isa-col-wrapper .isa-pill-norm {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: var(--isa-radius-xs);
+    background-color: var(--isa-blue-tint);
+    color: var(--isa-blue);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .isa-col-wrapper .isa-course-title {
+    font-size: 1.04rem;
+    font-weight: 700;
+    color: var(--isa-heading);
+    margin-bottom: 8px;
+    line-height: 1.32;
+  }
+
+  .isa-col-wrapper .isa-course-desc {
+    font-size: 0.87rem;
+    color: var(--isa-muted);
+    margin-bottom: 20px;
+    line-height: 1.55;
+  }
+
+  .isa-col-wrapper .isa-course-foot {
+    padding-top: 14px;
+    border-top: 1px solid var(--isa-border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.82rem;
+  }
+
+  .isa-col-wrapper .isa-course-level {
+    color: var(--isa-muted);
+    font-weight: 500;
+  }
+
+  .isa-col-wrapper .isa-course-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: 700;
+    color: var(--isa-blue);
+  }
+
+  .isa-col-wrapper .isa-course-link:hover {
+    gap: 8px;
+  }
+
+  .isa-col-wrapper .isa-empty-state {
+    display: none;
+    background-color: var(--isa-white);
+    border: 1px solid var(--isa-border);
+    border-radius: var(--isa-radius-md);
+    padding: 40px 24px;
+    text-align: center;
+  }
+
+  .isa-col-wrapper .isa-empty-state.is-visible {
+    display: block;
+  }
+
+  /* ==========================================================================
+     6. HUB DE SECCIONES ESTUDIANTILES (DIRECTORIO EJECUTIVO + MODAL PREVIEW)
+     ========================================================================== */
+  .isa-col-wrapper .isa-hub-banner {
+    display: grid;
+    grid-template-columns: 1.08fr 0.92fr;
+    background-color: var(--isa-navy);
+    color: var(--isa-white);
+    border-radius: var(--isa-radius-lg);
+    overflow: hidden;
+    margin-bottom: 36px;
+    box-shadow: var(--isa-shadow-md);
+  }
+
+  .isa-col-wrapper .isa-hub-banner-body {
+    padding: 38px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .isa-col-wrapper .isa-hub-banner-body h3 {
+    color: var(--isa-white);
+    font-size: 1.48rem;
+    margin-bottom: 10px;
+  }
+
+  .isa-col-wrapper .isa-hub-banner-body p {
+    color: var(--isa-blue-30);
+    font-size: 0.93rem;
+    line-height: 1.6;
+  }
+
+  .isa-col-wrapper .isa-hub-metrics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 28px;
+    padding-top: 22px;
+    border-top: 1px solid rgba(166, 188, 207, 0.2);
+  }
+
+  .isa-col-wrapper .isa-hub-metric strong {
+    display: block;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--isa-white);
+  }
+
+  .isa-col-wrapper .isa-hub-metric span {
+    font-size: 0.78rem;
+    color: var(--isa-blue-30);
+  }
+
+  .isa-col-wrapper .isa-hub-banner-media {
+    min-height: 290px;
+  }
+
+  .isa-col-wrapper .isa-filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+
+  .isa-col-wrapper .isa-region-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .isa-col-wrapper .isa-region-btn {
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-size: 0.83rem;
+    font-weight: 600;
+    border: 1px solid var(--isa-border-strong);
+    background-color: var(--isa-white);
+    color: var(--isa-body);
+    transition: all var(--isa-ease);
+  }
+
+  .isa-col-wrapper .isa-region-btn:hover {
+    border-color: var(--isa-blue);
+    color: var(--isa-blue);
+  }
+
+  .isa-col-wrapper .isa-region-btn.is-active {
+    background-color: var(--isa-blue);
+    border-color: var(--isa-blue);
+    color: var(--isa-white);
+  }
+
+  .isa-col-wrapper .isa-chapters-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+  }
+
+  .isa-col-wrapper .isa-chapter-card {
+    background-color: var(--isa-white);
+    border: 1px solid var(--isa-border);
+    border-radius: var(--isa-radius-md);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: all var(--isa-ease);
+  }
+
+  .isa-col-wrapper .isa-chapter-card:hover {
+    border-color: var(--isa-blue);
+    box-shadow: var(--isa-shadow-md);
+    transform: translateY(-2px);
+  }
+
+  .isa-col-wrapper .isa-chapter-card:hover .isa-chapter-photo img {
+    transform: scale(1.04);
+  }
+
+  .isa-col-wrapper .isa-chapter-card.is-hidden {
+    display: none;
+  }
+
+  .isa-col-wrapper .isa-chapter-photo {
+    aspect-ratio: 16 / 9.5;
+  }
+
+  .isa-col-wrapper .isa-chapter-photo::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(7, 25, 46, 0.05) 35%, rgba(7, 25, 46, 0.8) 100%);
+    z-index: 2;
+    pointer-events: none;
+  }
+
+  .isa-col-wrapper .isa-chapter-loc {
+    position: absolute;
+    bottom: 12px;
+    left: 14px;
+    right: 14px;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    color: var(--isa-white);
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+
+  .isa-col-wrapper .isa-chapter-loc-pin {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .isa-col-wrapper .isa-chapter-count-pill {
+    background-color: rgba(255, 255, 255, 0.16);
+    backdrop-filter: blur(6px);
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 0.71rem;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+  }
+
+  .isa-col-wrapper .isa-chapter-body {
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-grow: 1;
+  }
+
+  .isa-col-wrapper .isa-chapter-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--isa-heading);
+    margin-bottom: 8px;
+  }
+
+  .isa-col-wrapper .isa-chapter-desc {
+    font-size: 0.86rem;
+    color: var(--isa-muted);
+    line-height: 1.55;
+  }
+
+  .isa-col-wrapper .isa-chapter-gov-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 14px 0 18px;
+  }
+
+  .isa-col-wrapper .isa-chapter-gov-list span {
+    font-size: 0.71rem;
+    font-weight: 600;
+    color: var(--isa-body);
+    background-color: var(--isa-surface);
+    border: 1px solid var(--isa-border);
+    padding: 3px 8px;
+    border-radius: var(--isa-radius-xs);
+  }
+
+  /* ==========================================================================
+     7. NOSOTROS, JUNTA 2026-2027 Y DOCUMENTACIÓN ESAL
+     ========================================================================== */
+  .isa-col-wrapper .isa-about-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 28px;
+    align-items: stretch;
+  }
+
+  .isa-col-wrapper .isa-board-panel {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(145deg, var(--isa-navy) 0%, var(--isa-blue) 100%);
+    color: var(--isa-white);
+    border-radius: var(--isa-radius-lg);
+    padding: 36px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: var(--isa-shadow-md);
+  }
+
+  .isa-col-wrapper .isa-board-panel-bg {
+    position: absolute;
+    bottom: -20px;
+    right: -20px;
+    width: 280px;
+    height: 280px;
+    opacity: 0.12;
+    pointer-events: none;
+  }
+
+  .isa-col-wrapper .isa-board-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--isa-blue-30);
+    margin-bottom: 12px;
+  }
+
+  .isa-col-wrapper .isa-board-panel h3 {
+    color: var(--isa-white);
+    font-size: 1.48rem;
+    margin-bottom: 12px;
+  }
+
+  .isa-col-wrapper .isa-board-panel p {
+    color: rgba(255, 255, 255, 0.86);
+    font-size: 0.93rem;
+    margin-bottom: 24px;
+    line-height: 1.65;
+  }
+
+  .isa-col-wrapper .isa-president-card {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: 92px 1fr;
+    gap: 18px;
+    align-items: center;
+    background-color: rgba(7, 25, 46, 0.48);
+    border: 1px solid rgba(166, 188, 207, 0.28);
+    border-radius: var(--isa-radius-md);
+    padding: 16px;
+    margin-bottom: 26px;
+  }
+
+  .isa-col-wrapper .isa-president-photo {
+    width: 92px;
+    height: 92px;
+    border-radius: var(--isa-radius-sm);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+  }
+
+  .isa-col-wrapper .isa-about-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .isa-col-wrapper .isa-gov-card {
+    background-color: var(--isa-white);
+    border: 1px solid var(--isa-border);
+    border-radius: var(--isa-radius-md);
+    padding: 24px;
+    transition: border-color var(--isa-ease), box-shadow var(--isa-ease);
+  }
+
+  .isa-col-wrapper .isa-gov-card:hover {
+    border-color: var(--isa-border-strong);
+    box-shadow: var(--isa-shadow-xs);
+  }
+
+  .isa-col-wrapper .isa-gov-card h3 {
+    font-size: 1.08rem;
+    margin-bottom: 6px;
+  }
+
+  .isa-col-wrapper .isa-gov-card p {
+    font-size: 0.88rem;
+    color: var(--isa-muted);
+    margin-bottom: 14px;
+  }
+
+  .isa-col-wrapper .isa-esal-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .isa-col-wrapper .isa-esal-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--isa-heading);
+    background-color: var(--isa-surface);
+    border: 1px solid var(--isa-border);
+    padding: 7px 12px;
+    border-radius: var(--isa-radius-sm);
+  }
+
+  .isa-col-wrapper .isa-esal-btn svg {
+    color: var(--isa-blue);
+  }
+
+  .isa-col-wrapper .isa-esal-btn:hover {
+    border-color: var(--isa-blue);
+    color: var(--isa-blue);
+    background-color: var(--isa-blue-tint);
+  }
+
+  /* ==========================================================================
+     8. MEMBRESÍA Y COMITÉS TÉCNICOS
+     ========================================================================== */
+  .isa-col-wrapper .isa-dual-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 28px;
+  }
+
+  .isa-col-wrapper .isa-exec-box {
+    background-color: var(--isa-white);
+    border: 1px solid var(--isa-border);
+    border-radius: var(--isa-radius-lg);
+    padding: 34px;
+    box-shadow: var(--isa-shadow-xs);
+  }
+
+  .isa-col-wrapper .isa-benefit-list {
+    margin: 20px 0 24px;
+    display: grid;
+    gap: 14px;
+  }
+
+  .isa-col-wrapper .isa-benefit-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 0.9rem;
+    color: var(--isa-body);
+  }
+
+  .isa-col-wrapper .isa-check-badge {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background-color: var(--isa-blue-tint);
+    color: var(--isa-blue);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .isa-col-wrapper .isa-transition-box {
+    background-color: var(--isa-surface);
+    border: 1px solid var(--isa-border);
+    border-left: 3px solid var(--isa-blue);
+    padding: 18px 20px;
+    border-radius: 0 var(--isa-radius-sm) var(--isa-radius-sm) 0;
+    margin-bottom: 24px;
+  }
+
+  .isa-col-wrapper .isa-transition-box h4 {
+    font-size: 0.95rem;
+    color: var(--isa-heading);
+    margin-bottom: 4px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .isa-col-wrapper .isa-transition-box p {
+    font-size: 0.85rem;
+    color: var(--isa-muted);
+  }
+
+  .isa-col-wrapper .isa-committee-card {
+    border: 1px solid var(--isa-border);
+    border-radius: var(--isa-radius-md);
+    padding: 20px;
+    margin-top: 16px;
+    background-color: var(--isa-surface);
+    transition: border-color var(--isa-ease);
+  }
+
+  .isa-col-wrapper .isa-committee-card:hover {
+    border-color: var(--isa-blue-60);
+  }
+
+  .isa-col-wrapper .isa-committee-card h4 {
+    font-size: 1rem;
+    color: var(--isa-heading);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .isa-col-wrapper .isa-committee-card h4 svg {
+    color: var(--isa-blue);
+  }
+
+  .isa-col-wrapper .isa-committee-card p {
+    font-size: 0.86rem;
+    color: var(--isa-muted);
+  }
+
+  /* ==========================================================================
+     9. NOTICIAS Y EVENTOS
+     ========================================================================== */
+  .isa-col-wrapper .isa-news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .isa-col-wrapper .isa-news-card {
+    background-color: var(--isa-white);
+    border: 1px solid var(--isa-border);
+    border-radius: var(--isa-radius-md);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: all var(--isa-ease);
+  }
+
+  .isa-col-wrapper .isa-news-card:hover {
+    border-color: var(--isa-blue);
+    box-shadow: var(--isa-shadow-md);
+    transform: translateY(-2px);
+  }
+
+  .isa-col-wrapper .isa-news-card:hover .isa-news-photo img {
+    transform: scale(1.04);
+  }
+
+  .isa-col-wrapper .isa-news-photo {
+    aspect-ratio: 16 / 10;
+  }
+
+  .isa-col-wrapper .isa-news-body {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-grow: 1;
+  }
+
+  .isa-col-wrapper .isa-news-meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--isa-blue);
+    margin-bottom: 10px;
+  }
+
+  .isa-col-wrapper .isa-news-title {
+    font-size: 1.08rem;
+    font-weight: 700;
+    color: var(--isa-heading);
+    margin-bottom: 10px;
+    line-height: 1.35;
+  }
+
+  .isa-col-wrapper .isa-news-excerpt {
+    font-size: 0.87rem;
+    color: var(--isa-muted);
+    margin-bottom: 18px;
+  }
+
+  /* ==========================================================================
+     10. FOOTER EJECUTIVO (VERSIÓN NEGATIVA AUTORIZADA DEL LOGOTIPO ISA)
+     ========================================================================== */
+  .isa-col-wrapper .isa-footer {
+    background-color: var(--isa-navy);
+    color: var(--isa-white);
+    padding: 72px 0 32px;
+  }
+
+  .isa-col-wrapper .isa-footer-grid {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr 1fr 1fr;
+    gap: 40px;
+    padding-bottom: 48px;
+    border-bottom: 1px solid rgba(166, 188, 207, 0.16);
+  }
+
+  .isa-col-wrapper .isa-footer-brand {
+    display: inline-flex;
+    align-items: center;
+    margin-bottom: 16px;
+  }
+
+  .isa-col-wrapper .isa-footer-brand-mark {
+    padding: 10px 14px 10px 0;
+  }
+
+  .isa-col-wrapper .isa-footer-desc {
+    font-size: 0.86rem;
+    color: var(--isa-blue-30);
+    max-width: 310px;
+    line-height: 1.65;
+  }
+
+  .isa-col-wrapper .isa-footer-col h4 {
+    color: var(--isa-white);
+    font-size: 0.88rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    margin-bottom: 16px;
+  }
+
+  .isa-col-wrapper .isa-footer-col ul {
+    display: grid;
+    gap: 10px;
+  }
+
+  .isa-col-wrapper .isa-footer-col a {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.85rem;
+    color: var(--isa-blue-30);
+  }
+
+  .isa-col-wrapper .isa-footer-col a:hover {
+    color: var(--isa-white);
+  }
+
+  .isa-col-wrapper .isa-footer-bottom {
+    padding-top: 26px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+    font-size: 0.79rem;
+    color: rgba(166, 188, 207, 0.78);
+  }
+
+  /* ==========================================================================
+     11. MODAL LIGERO DE VISTA PREVIA — MICROSITIO AUTÓNOMO ESTUDIANTIL
+     ========================================================================== */
+  .isa-col-wrapper .isa-modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    background-color: rgba(7, 25, 46, 0.72);
+    backdrop-filter: blur(6px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+
+  .isa-col-wrapper .isa-modal-backdrop.is-open {
+    display: flex;
+  }
+
+  .isa-col-wrapper .isa-modal-dialog {
+    background-color: var(--isa-white);
+    border: 1px solid var(--isa-border);
+    border-radius: var(--isa-radius-lg);
+    max-width: 680px;
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: var(--isa-shadow-lg);
+    animation: isaModalIn 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  @keyframes isaModalIn {
+    from {
+      opacity: 0;
+      transform: translateY(10px) scale(0.98);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+
+  .isa-col-wrapper .isa-modal-head {
+    background-color: var(--isa-navy);
+    color: var(--isa-white);
+    padding: 24px 28px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .isa-col-wrapper .isa-modal-head h3 {
+    color: var(--isa-white);
+    font-size: 1.25rem;
+    margin-top: 4px;
+  }
+
+  .isa-col-wrapper .isa-modal-close {
+    width: 34px;
+    height: 34px;
+    border-radius: var(--isa-radius-sm);
+    background-color: rgba(255, 255, 255, 0.1);
+    color: var(--isa-white);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .isa-col-wrapper .isa-modal-close:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+  }
+
+  .isa-col-wrapper .isa-modal-body {
+    padding: 26px 28px;
+    display: grid;
+    gap: 20px;
+  }
+
+  .isa-col-wrapper .isa-modal-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  .isa-col-wrapper .isa-modal-block {
+    background-color: var(--isa-surface);
+    border: 1px solid var(--isa-border);
+    border-radius: var(--isa-radius-sm);
+    padding: 16px;
+  }
+
+  .isa-col-wrapper .isa-modal-block h4 {
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--isa-blue);
+    margin-bottom: 10px;
+  }
+
+  .isa-col-wrapper .isa-modal-list {
+    display: grid;
+    gap: 7px;
+    font-size: 0.85rem;
+    color: var(--isa-body);
+  }
+
+  .isa-col-wrapper .isa-modal-foot {
+    padding: 18px 28px;
+    background-color: var(--isa-surface);
+    border-top: 1px solid var(--isa-border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  /* ==========================================================================
+     RESPONSIVE DESIGN (1440px / 1280px / 768px / 375px)
+     ========================================================================== */
+  @media (max-width: 1080px) {
+    .isa-col-wrapper .isa-hero-grid,
+    .isa-col-wrapper .isa-hub-banner,
+    .isa-col-wrapper .isa-about-grid,
+    .isa-col-wrapper .isa-dual-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .isa-col-wrapper .isa-training-grid,
+    .isa-col-wrapper .isa-chapters-grid,
+    .isa-col-wrapper .isa-news-grid,
+    .isa-col-wrapper .isa-sponsors-platinum,
+    .isa-col-wrapper .isa-allies-row {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .isa-col-wrapper .isa-footer-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .isa-col-wrapper .isa-nav {
+      display: none;
+      position: absolute;
+      top: 86px;
+      left: 0;
+      right: 0;
+      background-color: var(--isa-white);
+      border-bottom: 2px solid var(--isa-blue);
+      box-shadow: var(--isa-shadow-md);
+      flex-direction: column;
+      align-items: stretch;
+      padding: 16px 24px 24px;
+      gap: 4px;
+      max-height: calc(100vh - 86px);
+      overflow-y: auto;
+    }
+
+    .isa-col-wrapper .isa-nav.is-open {
+      display: flex;
+    }
+
+    .isa-col-wrapper .isa-dropdown {
+      position: static;
+      opacity: 1;
+      visibility: visible;
+      transform: none;
+      box-shadow: none;
+      border: none;
+      border-left: 2px solid var(--isa-border-strong);
+      border-radius: 0;
+      margin: 2px 0 8px 12px;
+      padding: 2px 0 2px 10px;
+    }
+
+    .isa-col-wrapper .isa-mobile-toggle {
+      display: inline-flex;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .isa-col-wrapper .isa-container {
+      padding: 0 18px;
+    }
+
+    .isa-col-wrapper .isa-section {
+      padding: 64px 0;
+    }
+
+    .isa-col-wrapper .isa-topbar-id {
+      display: none;
+    }
+
+    .isa-col-wrapper .isa-hero-stats,
+    .isa-col-wrapper .isa-hub-metrics,
+    .isa-col-wrapper .isa-training-grid,
+    .isa-col-wrapper .isa-chapters-grid,
+    .isa-col-wrapper .isa-news-grid,
+    .isa-col-wrapper .isa-sponsors-platinum,
+    .isa-col-wrapper .isa-allies-row,
+    .isa-col-wrapper .isa-footer-grid,
+    .isa-col-wrapper .isa-modal-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .isa-col-wrapper .isa-governance-card {
+      margin: 12px 0 0;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .isa-col-wrapper .isa-hub-banner-body,
+    .isa-col-wrapper .isa-board-panel,
+    .isa-col-wrapper .isa-exec-box {
+      padding: 24px 20px;
+    }
+
+    .isa-col-wrapper .isa-president-card {
+      grid-template-columns: 1fr;
+    }
+
+    .isa-col-wrapper .isa-search-box {
+      max-width: 100%;
+    }
+  }
+</style>
+
+<div class="isa-col-wrapper">
+
+  <!-- 1. BARRA UTILITARIA EJECUTIVA -->
+  <div class="isa-topbar">
+    <div class="isa-container isa-topbar-inner">
+      <span class="isa-topbar-id">
+        <span class="isa-topbar-dot"></span>
+        International Society of Automation · Representación Oficial en Colombia
+      </span>
+      <div class="isa-topbar-links">
+        <a href="#esal">
+          <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+          Documentación ESAL
+        </a>
+        <a href="#membresia-desempleados">Apoyo Miembros en Transición</a>
+        <a href="https://www.isa.org" target="_blank" rel="noopener noreferrer">
+          Portal Global isa.org
+          <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. HEADER PRINCIPAL CON LOGOTIPO OFICIAL ISA Y ÁREA DE RESGUARDO (1/2x) -->
+  <header class="isa-header">
+    <div class="isa-container isa-header-inner">
+      <a href="#" class="isa-brand" aria-label="ISA Sección Colombia — Inicio">
+        <!-- WP MEDIA SRC: SVG oficial inline conforme al manual de identidad ISA (3 medias lunas Pantone 541C 30%/60%/100%, ISA en #000000, TM y resguardo >= 1/2x) -->
+        <span class="isa-brand-mark">
+          <svg width="56" height="54" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logotipo Oficial ISA">
+            <!-- Media luna izquierda: 30% ISA Blue (#A6BCCF) -->
+            <path d="M13.5 45.5C6.2 33.8 9.8 17.6 22.8 10.6C26.4 8.7 30.3 7.8 34.2 7.8C25.4 11.4 18.8 19.6 17.6 29.5C16.9 35.2 18.1 40.9 20.8 45.8C18.1 46.2 15.6 46.1 13.5 45.5Z" fill="#A6BCCF"/>
+            <!-- Media luna superior derecha: 60% ISA Blue (#597FA3) -->
+            <path d="M36.5 7.6C49.6 8.4 60.2 18.5 61.4 31.6C61.8 35.6 61.1 39.6 59.5 43.1C58.8 33.4 52.8 24.4 43.4 20.1C38.4 17.8 32.9 17.2 27.6 18.2C29.9 13.1 33.1 9.4 36.5 7.6Z" fill="#597FA3"/>
+            <!-- Media luna inferior base: 100% ISA Blue Pantone 541C (#003B71) -->
+            <path d="M58.2 45.6C51.6 56.8 37.4 61.6 24.8 56.6C20.2 54.8 16.4 51.8 13.8 48.1C22.6 52.2 33.4 52.1 42.4 47.2C47.4 44.5 51.4 40.3 53.8 35.3C56.5 38.6 58.1 42.1 58.2 45.6Z" fill="#003B71"/>
+            <!-- Tipografía central oficial "ISA" en Negro Puro (#000000) -->
+            <text x="35.5" y="40.5" fill="#000000" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="19.5" font-weight="800" text-anchor="middle" letter-spacing="0.4">ISA</text>
+            <!-- Símbolo legal TM en esquina inferior derecha de la media luna base -->
+            <text x="59.5" y="55.5" fill="#003B71" font-family="Inter, Arial, sans-serif" font-size="5.2" font-weight="700" letter-spacing="0.2">TM</text>
+          </svg>
+        </span>
+        <span class="isa-brand-divider" aria-hidden="true"></span>
+        <span class="isa-brand-text">
+          <span class="isa-brand-sub">Sección Oficial</span>
+          <span class="isa-brand-country">COLOMBIA</span>
+        </span>
+      </a>
+
+      <nav class="isa-nav" id="isaMainNav" aria-label="Navegación Principal">
+        <div class="isa-nav-item">
+          <a href="#nosotros" class="isa-nav-link">
+            Nosotros
+            <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </a>
+          <div class="isa-dropdown">
+            <a href="#nosotros">Quiénes Somos <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg></a>
+            <a href="#junta-actual">Junta Actual (Elección 2027) <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg></a>
+            <a href="#historia">Historia Institucional <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg></a>
+            <a href="#esal">Documentación ESAL <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg></a>
+          </div>
+        </div>
+
+        <div class="isa-nav-item">
+          <a href="#membresia" class="isa-nav-link">
+            Membresía
+            <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </a>
+          <div class="isa-dropdown">
+            <a href="#membresia">Beneficios Generales <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg></a>
+            <a href="#membresia-desempleados">Miembros Desempleados <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg></a>
+            <a href="https://www.isa.org/membership" target="_blank" rel="noopener noreferrer">
+              Portal Oficial isa.org
+              <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="isa-nav-item">
+          <a href="#capacitacion" class="isa-nav-link">
+            Capacitación
+            <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </a>
+          <div class="isa-dropdown">
+            <a href="#capacitacion" data-jump-tab="diplomados">Diplomados Normativos (3) <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg></a>
+            <a href="#capacitacion" data-jump-tab="agenda">Agenda Académica (7) <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg></a>
+            <a href="#capacitacion" data-jump-tab="certificaciones">Certificaciones CCST, CAP, SIS <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg></a>
+          </div>
+        </div>
+
+        <div class="isa-nav-item">
+          <a href="#secciones-estudiantiles" class="isa-nav-link">
+            Secciones Estudiantiles
+            <span class="isa-nav-pill">Hub</span>
+          </a>
+        </div>
+
+        <div class="isa-nav-item">
+          <a href="#comites" class="isa-nav-link">
+            Comités
+            <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </a>
+          <div class="isa-dropdown">
+            <a href="#comites">Comité Educativo (Congreso y Feria) <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg></a>
+            <a href="#comites">Otros Comités Técnicos <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg></a>
+          </div>
+        </div>
+
+        <div class="isa-nav-item">
+          <a href="#noticias-eventos" class="isa-nav-link">Noticias y Eventos</a>
+        </div>
+
+        <div class="isa-nav-item">
+          <a href="#patrocinadores" class="isa-nav-link">Patrocinadores</a>
+        </div>
+      </nav>
+
+      <div class="isa-header-actions">
+        <a href="#membresia" class="isa-btn isa-btn-primary isa-btn-sm">
+          Únete a ISA
+          <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+        <button type="button" class="isa-mobile-toggle" id="isaMobileBtn" aria-label="Abrir menú de navegación" aria-expanded="false">
+          <svg class="isa-icon isa-icon-lg" viewBox="0 0 24 24">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 3. HERO EJECUTIVO CON DIAGRAMA VECTORIAL DE TOPOLOGÍA INDUSTRIAL -->
+  <section class="isa-hero">
+    <svg class="isa-hero-bg-svg" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <g stroke="#CBD5E1" stroke-width="1">
+        <path d="M120 0V600M260 0V600M400 0V600M540 0V600M680 0V600" stroke-opacity="0.45"/>
+        <path d="M0 110H800M0 250H800M0 390H800M0 530H800" stroke-opacity="0.45"/>
+      </g>
+      <g stroke="#597FA3" stroke-width="1.25" stroke-opacity="0.28">
+        <path d="M120 250L260 110H540L680 250V390L540 530H260L120 390Z"/>
+        <circle cx="260" cy="110" r="5" fill="#FFFFFF"/>
+        <circle cx="540" cy="110" r="5" fill="#FFFFFF"/>
+        <circle cx="680" cy="250" r="5" fill="#FFFFFF"/>
+        <circle cx="540" cy="530" r="5" fill="#FFFFFF"/>
+        <circle cx="260" cy="390" r="6" fill="#EBF2F7"/>
+      </g>
+    </svg>
+
+    <div class="isa-container isa-hero-grid">
+      <div class="isa-reveal">
+        <div class="isa-hero-kicker">
+          <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+          Estándares ANSI/ISA · Automatización · Industria 4.0
+        </div>
+        <h1 class="isa-hero-title">
+          Ingeniería, estándares y talento que lideran la <span>automatización en Colombia</span>.
+        </h1>
+        <p class="isa-hero-lead">
+          Conectamos a líderes industriales, especialistas certificados y capítulos universitarios autónomos bajo el respaldo técnico global de la <em>International Society of Automation</em>.
+        </p>
+
+        <div class="isa-hero-ctas">
+          <a href="#capacitacion" class="isa-btn isa-btn-primary">
+            Explorar Capacitación
+            <svg class="isa-icon" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+          <a href="#secciones-estudiantiles" class="isa-btn isa-btn-secondary">
+            Hub Secciones Estudiantiles
+          </a>
+        </div>
+
+        <div class="isa-hero-stats isa-tabular">
+          <div>
+            <div class="isa-stat-val">14<span>+</span></div>
+            <div class="isa-stat-lbl">Diplomados, cursos técnicos y certificaciones globales</div>
+          </div>
+          <div>
+            <div class="isa-stat-val">6 <span>Hubs</span></div>
+            <div class="isa-stat-lbl">Secciones estudiantiles con gobernanza autónoma</div>
+          </div>
+          <div>
+            <div class="isa-stat-val">40k<span>+</span></div>
+            <div class="isa-stat-lbl">Profesionales conectados en la red mundial ISA</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="isa-hero-stage isa-reveal">
+        <figure class="isa-media-shell isa-hero-photo">
+          <!-- WP MEDIA SRC: reemplazar por URL de Biblioteca de Medios (Ingenieros / Laboratorio de automatización ISA Colombia — 1200x900px) -->
+          <img
+            src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=82"
+            alt="Ingeniera especialista operando sistemas de automatización y control industrial"
+            onerror="this.style.opacity='0';"
+          />
+          <figcaption class="isa-hero-caption">
+            <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            Excelencia Normativa OT / ICS
+          </figcaption>
+        </figure>
+
+        <div class="isa-governance-card">
+          <div>
+            <div class="isa-gov-meta">Gobernanza · Asamblea Extraordinaria 14 Ago 2026</div>
+            <div class="isa-gov-headline">Maximillian Kon elegido Presidente 2027 de ISA Sección Colombia</div>
+          </div>
+          <a href="#junta-actual" class="isa-btn isa-btn-secondary isa-btn-sm">
+            Ver Junta
+            <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. PATROCINADORES Y COLABORADORES CON ENFOQUE INTERNACIONAL -->
+  <section class="isa-sponsors" id="patrocinadores">
+    <div class="isa-container isa-reveal">
+      <div class="isa-section-head" style="margin-bottom: 32px;">
+        <div>
+          <span class="isa-eyebrow">Ecosistema Corporativo Internacional</span>
+          <h2 class="isa-section-title">Patrocinadores y Colaboradores</h2>
+        </div>
+        <p class="isa-section-lead" style="margin-top: 0; max-width: 500px;">
+          Compañías globales y aliados técnicos que respaldan el Congreso Internacional, la transferencia de estándares y las becas estudiantiles.
+        </p>
+      </div>
+
+      <div class="isa-tier-heading">Global &amp; Platinum Corporate Partners</div>
+      <div class="isa-sponsors-platinum">
+        <!-- WP MEDIA SRC: reemplazar SVG por logo oficial del Patrocinador Corporativo 1 en Biblioteca de Medios -->
+        <div class="isa-sponsor-tile">
+          <svg width="176" height="38" viewBox="0 0 176 38" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vortex Process Systems">
+            <rect x="2" y="7" width="24" height="24" rx="5" stroke="currentColor" stroke-width="2.2"/>
+            <path d="M9 19H19M14 14V24" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <text x="35" y="21" fill="currentColor" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="800" letter-spacing="0.8">VORTEX</text>
+            <text x="35" y="31" fill="currentColor" font-family="Inter, sans-serif" font-size="8" font-weight="600" letter-spacing="1.8" opacity="0.75">PROCESS AUTOMATION</text>
+          </svg>
+          <div class="isa-sponsor-domain">Control Distribuido y Procesos</div>
+        </div>
+
+        <!-- WP MEDIA SRC: reemplazar SVG por logo oficial del Patrocinador Corporativo 2 en Biblioteca de Medios -->
+        <div class="isa-sponsor-tile">
+          <svg width="176" height="38" viewBox="0 0 176 38" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Kinetix Instrumentation">
+            <circle cx="14" cy="19" r="11" stroke="currentColor" stroke-width="2.2"/>
+            <path d="M14 19L20 13" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <circle cx="14" cy="19" r="2.5" fill="currentColor"/>
+            <text x="34" y="21" fill="currentColor" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="800" letter-spacing="0.8">KINETIX</text>
+            <text x="34" y="31" fill="currentColor" font-family="Inter, sans-serif" font-size="8" font-weight="600" letter-spacing="1.8" opacity="0.75">FIELD INSTRUMENTATION</text>
+          </svg>
+          <div class="isa-sponsor-domain">Instrumentación y Analítica</div>
+        </div>
+
+        <!-- WP MEDIA SRC: reemplazar SVG por logo oficial del Patrocinador Corporativo 3 en Biblioteca de Medios -->
+        <div class="isa-sponsor-tile">
+          <svg width="176" height="38" viewBox="0 0 176 38" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Aegis OT CyberDefense">
+            <path d="M14 7L24 11V19C24 25.2 19.7 29.8 14 31.5C8.3 29.8 4 25.2 4 19V11L14 7Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+            <path d="M10.5 19.5L13 22L18 16.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="34" y="21" fill="currentColor" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="800" letter-spacing="0.8">AEGIS OT</text>
+            <text x="34" y="31" fill="currentColor" font-family="Inter, sans-serif" font-size="8" font-weight="600" letter-spacing="1.8" opacity="0.75">INDUSTRIAL SECURITY</text>
+          </svg>
+          <div class="isa-sponsor-domain">Ciberseguridad OT · IEC 62443</div>
+        </div>
+
+        <!-- WP MEDIA SRC: reemplazar SVG por logo oficial del Patrocinador Corporativo 4 en Biblioteca de Medios -->
+        <div class="isa-sponsor-tile">
+          <svg width="176" height="38" viewBox="0 0 176 38" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GridPulse Digital Energy">
+            <polygon points="15 6 6 20 14 20 12 32 23 17 15 17 15 6" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <text x="33" y="21" fill="currentColor" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="800" letter-spacing="0.6">GRIDPULSE</text>
+            <text x="33" y="31" fill="currentColor" font-family="Inter, sans-serif" font-size="8" font-weight="600" letter-spacing="1.8" opacity="0.75">DIGITAL SUBSTATIONS</text>
+          </svg>
+          <div class="isa-sponsor-domain">Subestaciones y Energía Digital</div>
+        </div>
+      </div>
+
+      <div class="isa-tier-heading">Colaboradores Institucionales, Académicos y Gremiales</div>
+      <div class="isa-allies-row">
+        <a href="#patrocinadores" class="isa-ally-card">
+          <div>
+            ISA District 4 South America
+            <span class="isa-ally-type">Articulación Internacional</span>
+          </div>
+          <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+        </a>
+        <a href="#patrocinadores" class="isa-ally-card">
+          <div>
+            Consejo Nacional de Ingeniería
+            <span class="isa-ally-type">Aliado Gremial</span>
+          </div>
+          <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+        </a>
+        <a href="#patrocinadores" class="isa-ally-card">
+          <div>
+            Red de Laboratorios Universitarios
+            <span class="isa-ally-type">Cooperación Académica</span>
+          </div>
+          <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+        </a>
+        <a href="#patrocinadores" class="isa-ally-card">
+          <div>
+            Clúster Energía &amp; Manufactura 4.0
+            <span class="isa-ally-type">Partner Congreso y Feria</span>
+          </div>
+          <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+        </a>
+      </div>
+
+      <div class="isa-b2b-strip">
+        <div>
+          <h3>Vincule su organización como Patrocinador Oficial 2027</h3>
+          <p>Visibilidad ejecutiva ante directores de planta, integradores y líderes de proyectos en Colombia y la región Andina.</p>
+        </div>
+        <a href="mailto:contacto@isa-colombia.org" class="isa-btn isa-btn-white isa-btn-sm">
+          Solicitar Dossier Corporativo
+          <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. CAPACITACIÓN Y CERTIFICACIONES (TABS + BUSCADOR INSTANTÁNEO) -->
+  <section class="isa-section isa-section-alt" id="capacitacion">
+    <div class="isa-container">
+      <div class="isa-section-head isa-reveal">
+        <div>
+          <span class="isa-eyebrow">Formación Normativa Especializada</span>
+          <h2 class="isa-section-title">Capacitación y Certificaciones</h2>
+          <p class="isa-section-lead">
+            Programas estructurados sobre normas ANSI/ISA e IEC para equipos de ingeniería, mantenimiento, proyectos y ciberseguridad industrial.
+          </p>
+        </div>
+      </div>
+
+      <div class="isa-catalog-controls isa-reveal">
+        <div class="isa-tabs" role="tablist" aria-label="Categorías de Capacitación">
+          <button type="button" class="isa-tab-btn is-active" data-filter="all" role="tab" aria-selected="true">Todos (14)</button>
+          <button type="button" class="isa-tab-btn" data-filter="diplomados" role="tab" aria-selected="false">Diplomados (3)</button>
+          <button type="button" class="isa-tab-btn" data-filter="agenda" role="tab" aria-selected="false">Agenda Académica (7)</button>
+          <button type="button" class="isa-tab-btn" data-filter="certificaciones" role="tab" aria-selected="false">Certificaciones ISA (4)</button>
+        </div>
+
+        <div class="isa-search-box">
+          <svg class="isa-icon isa-search-icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input
+            type="search"
+            id="isaCourseSearch"
+            class="isa-search-input"
+            placeholder="Filtrar por norma o tema (ej. 62443, SIS, Batch)..."
+            aria-label="Filtrar programas por palabra clave o código de norma"
+          />
+          <button type="button" id="isaCourseClear" class="isa-search-clear" aria-label="Limpiar búsqueda">
+            <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="isa-catalog-status isa-tabular" id="isaCourseCount">Mostrando 14 programas técnicos activos</div>
+
+      <div class="isa-training-grid" id="isaTrainingGrid">
+        <!-- DIPLOMADOS (3) -->
+        <article class="isa-course-card" data-category="diplomados">
+          <div>
+            <div class="isa-course-top">
+              <span class="isa-course-icon-badge">
+                <svg class="isa-icon isa-icon-lg" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+              </span>
+              <div class="isa-course-tags">
+                <span class="isa-pill-type">Diplomado</span>
+                <span class="isa-pill-norm">ANSI/ISA-88</span>
+              </div>
+            </div>
+            <h3 class="isa-course-title">Control BATCH (ANSI/ISA-88)</h3>
+            <p class="isa-course-desc">Diseño modular de modelos físicos, control procedimental, recetas maestras y gestión de procesos industriales por lotes.</p>
+          </div>
+          <div class="isa-course-foot">
+            <span class="isa-course-level">Intensivo · Sincrónico</span>
+            <a href="#inscripcion" class="isa-course-link">
+              Temario
+              <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="isa-course-card" data-category="diplomados">
+          <div>
+            <div class="isa-course-top">
+              <span class="isa-course-icon-badge">
+                <svg class="isa-icon isa-icon-lg" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="8" y1="13" x2="16" y2="13"></line><line x1="8" y1="17" x2="13" y2="17"></line></svg>
+              </span>
+              <div class="isa-course-tags">
+                <span class="isa-pill-type">Diplomado</span>
+                <span class="isa-pill-norm">ANSI/ISA-5.1</span>
+              </div>
+            </div>
+            <h3 class="isa-course-title">Documentación para Control e Instrumentación basado en Normas ISA</h3>
+            <p class="isa-course-desc">Estandarización de simbología P&amp;ID, diagramas de lazo, hojas de especificación y entregables de ingeniería de detalle.</p>
+          </div>
+          <div class="isa-course-foot">
+            <span class="isa-course-level">Intensivo · Sincrónico</span>
+            <a href="#inscripcion" class="isa-course-link">
+              Temario
+              <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="isa-course-card" data-category="diplomados">
+          <div>
+            <div class="isa-course-top">
+              <span class="isa-course-icon-badge">
+                <svg class="isa-icon isa-icon-lg" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg>
+              </span>
+              <div class="isa-course-tags">
+                <span class="isa-pill-type">Diplomado</span>
+                <span class="isa-pill-norm">ISA/IEC 62443</span>
+              </div>
+            </div>
+            <h3 class="isa-course-title">Fundamentos de Ciberseguridad Industrial</h3>
+            <p class="isa-course-desc">Gobernanza del riesgo cibernético en entornos OT/ICS, segmentación por zonas y conductos y protección de activos críticos.</p>
+          </div>
+          <div class="isa-course-foot">
+            <span class="isa-course-level">Intensivo · Sincrónico</span>
+            <a href="#inscripcion" class="isa-course-link">
+              Temario
+              <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- CERTIFICACIONES (4) -->
+        <article class="isa-course-card" data-category="certificaciones">
+          <div>
+            <div class="isa-course-top">
+              <span class="isa-course-icon-badge">
+                <svg class="isa-icon isa-icon-lg" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"></circle><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"></path></svg>
+              </span>
+              <div class="isa-course-tags">
+                <span class="isa-pill-type is-cert">Certificación</span>
+                <span class="isa-pill-norm">Global ISA</span>
+              </div>
+            </div>
+            <h3 class="isa-course-title">CCST — Certified Control Systems Technician</h3>
+            <p class="isa-course-desc">Acreditación internacional de competencias en calibración, mantenimiento, arranque y diagnóstico de instrumentación y control.</p>
+          </div>
+          <div class="isa-course-foot">
+            <span class="isa-course-level">Niveles I, II y III</span>
+            <a href="#inscripcion" class="isa-course-link">
+              Requisitos
+              <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="isa-course-card" data-category="certificaciones">
+          <div>
+            <div class="isa-course-top">
+              <span class="isa-course-icon-badge">
+                <svg class="isa-icon isa-icon-lg" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"></circle><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"></path></svg>
+              </span>
+              <div class="isa-course-tags">
+                <span class="isa-pill-type is-cert">Certificación</span>
+                <span class="isa-pill-norm">Global ISA</span>
+              </div>
+            </div>
+            <h3 class="isa-course-title">CAP — Certified Automation Professional</h3>
+            <p class="isa-course-desc">Certificación integral para ingenieros líderes sobre dirección, definición, diseño, despliegue y soporte de sistemas de automatización.</p>
+          </div>
+          <div class="isa-course-foot">
+            <span class="isa-course-level">Acreditación Senior</span>
+            <a href="#inscripcion" class="isa-course-link">
+              Requisitos
+              <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="isa-course-card" data-category="certificaciones">
+          <div>
+            <div class="isa-course-top">
+              <span class="isa-course-icon-badge">
+                <svg class="isa-icon isa-icon-lg" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+              </span>
+              <div class="isa-course-tags">
+                <span class="isa-pill-type is-cert">Certificación</span>
+                <span class="isa-pill-norm">ISA/IEC 62443</span>
+              </div>
+            </div>
+            <h3 class="isa-course-title">Certificación en Ciberseguridad Industrial</h3>
+            <p class="isa-course-desc">Ruta oficial de certificados internacionales para especialistas en evaluación de vulnerabilidades, diseño seguro y operación OT.</p>
+          </div>
+          <div class="isa-course-foot">
+            <span class="isa-course-level">Programa Oficial ISA</span>
+            <a href="#inscripcion" class="isa-course-link">
+              Requisitos
+              <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="isa-course-card" data-category="certificaciones">
+          <div>
+            <div class="isa-course-top">
+              <span class="isa-course-icon-badge">
+                <svg class="isa-icon isa-icon-lg" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+              </span>
+              <div class="isa-course-tags">
+                <span class="isa-pill-type is-cert">Certificación</span>
+                <span class="isa-pill-norm">EC50SP · ISA-84</span>
+              </div>
+            </div>
+            <h3 class="isa-course-title">SIS (EC50SP) — Sistemas Instrumentados de Seguridad</h3>
+            <p class="isa-course-desc">Ingeniería del ciclo de vida de seguridad funcional, asignación y verificación de niveles SIL con examen de certificado ISA.</p>
+          </div>
+          <div class="isa-course-foot">
+            <span class="isa-course-level">Curso Oficial + Examen</span>
+            <a href="#inscripcion" class="isa-course-link">
+              Requisitos
+              <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- AGENDA ACADÉMICA (7) -->
+        <article class="isa-course-card" data-category="agenda">
+          <div>
+            <div class="isa-course-top">
+              <span class="isa-course-icon-badge">
+                <svg class="isa-icon isa-icon-lg" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+              </span>
+              <div class="isa-course-tags">
+                <span class="isa-pill-type">Agenda Académica</span>
+                <span class="isa-pill-norm">Gestión OT</span>
+              </div>
+            </div>
+            <h3 class="isa-course-title">Administración de Proyectos</h3>
+            <p class="isa-course-desc">Estructuración de alcance, CAPEX/OPEX, gestión de riesgos técnicos, pruebas FAT/SAT y comisionamiento en automatización.</p>
+          </div>
+          <div class="isa-course-foot">
+            <span class="isa-course-level">Curso Especializado</span>
+            <a href="#inscripcion" class="isa-course-link">
+              Inscribirse
+              <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="isa-course-card" data-category="agenda">
+          <div>
+            <div class="isa-course-top">
+              <span class="isa-course-icon-badge">
+                <svg class="isa-icon isa-icon-lg" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+              </span>
+              <div class="isa-course-tags">
+                <span class="isa-pill-type">Agenda Académica</span>
+                <span class="isa-pill-norm">IEC 61850</span>
+              </div>
+            </div>
+            <h3 class="isa-course-title">Subestaciones Digitales 2.0</h3>
+            <p class="isa-course-desc">Arquitecturas de bus de estación y proceso, mensajería GOOSE/Sampled Values, sincronismo PTP y protección digital.</p>
+          </div>
+          <div class="isa-course-foot">
+            <span class="isa-course-level">Curso Especializado</span>
+            <a href="#inscripcion" class="isa-course-link">
+              Inscribirse
+              <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="isa-course-card" data-category="agenda">
+          <div>
+            <div class="isa-course-top">
+              <span class="isa-course-icon-badge">
+                <svg class="isa-icon isa-icon-lg" viewBox="0 0 24 24"><path d="M5 12.55a11 11 0 0 1 14.08 0"></path><path d="M1.42 9a16 16 0 0 1 21.16 0"></path><path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path><line x1="12" y1="20" x2="12.01" y2="20"></line></svg>
+              </span>
+              <div class="isa-course-tags">
+                <span class="isa-pill-type">Agenda Académica</span>
+                <span class="isa-pill-norm">ISA-100.11a</span>
+              </div>
+            </div>
+            <h3 class="isa-course-title">Redes Inalámbricas ISA-100 y WirelessHART</h3>
+            <p class="isa-course-desc">Ingeniería de redes malla industriales, coexistencia espectral, cifrado extremo a extremo e integración con sistemas host.</p>
+          </div>
+          <div class="isa-course-foot">
+            <span class="isa-course-level">Curso Especializado</span>
+            <a href="#inscripcion" class="isa-course-link">
+              Inscribirse
+              <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="isa-course-card" data-category="agenda">
+          <div>
+            <div class="isa-course-top">
+              <span class="isa-course-icon-badge">
+                <svg class="isa-icon isa-icon-lg" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line></svg>
+              </span>
+              <div class="isa-course-tags">
+                <span class="isa-pill-type">Agenda Académica</span>
+                <span class="isa-pill-norm">Buses de Campo</span>
+              </div>
+            </div>
+            <h3 class="isa-course-title">Fieldbus y Profibus PA</h3>
+            <p class="isa-course-desc">Cálculo de segmentos, seguridad intrínseca FISCO/FNICO, acopladores, diagnóstico de capa física e integración DCS/PLC.</p>
+          </div>
+          <div class="isa-course-foot">
+            <span class="isa-course-level">Curso Especializado</span>
+            <a href="#inscripcion" class="isa-course-link">
+              Inscribirse
+              <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="isa-course-card" data-category="agenda">
+          <div>
+            <div class="isa-course-top">
+              <span class="isa-course-icon-badge">
+                <svg class="isa-icon isa-icon-lg" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+              </span>
+              <div class="isa-course-tags">
+                <span class="isa-pill-type">Agenda Académica</span>
+                <span class="isa-pill-norm">IEC 61511</span>
+              </div>
+            </div>
+            <h3 class="isa-course-title">Introducción a Sistemas Instrumentados de Seguridad (SIS)</h3>
+            <p class="isa-course-desc">Fundamentos de análisis de riesgos de proceso, capas independientes de protección (LOPA) y arquitectura de funciones SIF.</p>
+          </div>
+          <div class="isa-course-foot">
+            <span class="isa-course-level">Curso Especializado</span>
+            <a href="#inscripcion" class="isa-course-link">
+              Inscribirse
+              <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="isa-course-card" data-category="agenda">
+          <div>
+            <div class="isa-course-top">
+              <span class="isa-course-icon-badge">
+                <svg class="isa-icon isa-icon-lg" viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+              </span>
+              <div class="isa-course-tags">
+                <span class="isa-pill-type">Agenda Académica</span>
+                <span class="isa-pill-norm">Fundamentos</span>
+              </div>
+            </div>
+            <h3 class="isa-course-title">Instrumentación Básica</h3>
+            <p class="isa-course-desc">Principios de medición, selección y dimensionamiento de transmisores de presión, caudal, nivel, temperatura y válvulas de control.</p>
+          </div>
+          <div class="isa-course-foot">
+            <span class="isa-course-level">Curso Especializado</span>
+            <a href="#inscripcion" class="isa-course-link">
+              Inscribirse
+              <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="isa-course-card" data-category="agenda">
+          <div>
+            <div class="isa-course-top">
+              <span class="isa-course-icon-badge">
+                <svg class="isa-icon isa-icon-lg" viewBox="0 0 24 24"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+              </span>
+              <div class="isa-course-tags">
+                <span class="isa-pill-type">Agenda Académica</span>
+                <span class="isa-pill-norm">ISA-TR84.00.07</span>
+              </div>
+            </div>
+            <h3 class="isa-course-title">Sistemas de Detección de Fuego y Gas</h3>
+            <p class="isa-course-desc">Filosofías de detección temprana, modelamiento de cobertura geográfica/escenario y lógicas de mitigación en plantas críticas.</p>
+          </div>
+          <div class="isa-course-foot">
+            <span class="isa-course-level">Curso Especializado</span>
+            <a href="#inscripcion" class="isa-course-link">
+              Inscribirse
+              <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <div class="isa-empty-state" id="isaTrainingEmpty">
+        <h3 style="font-size: 1.05rem; margin-bottom: 6px;">No se encontraron programas con ese criterio</h3>
+        <p style="font-size: 0.88rem; color: var(--isa-muted); margin-bottom: 16px;">Intente buscar por norma (ej. 62443, ISA-88, IEC 61850) o restablezca los filtros activos.</p>
+        <button type="button" id="isaResetSearch" class="isa-btn isa-btn-secondary isa-btn-sm">Restablecer catálogo completo</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. HUB DE SECCIONES ESTUDIANTILES (DIRECTORIO AUTÓNOMO + PREVIEW MODAL) -->
+  <section class="isa-section" id="secciones-estudiantiles">
+    <div class="isa-container">
+      <div class="isa-section-head isa-reveal">
+        <div>
+          <span class="isa-eyebrow">Talento Joven y Gobernanza Universitaria</span>
+          <h2 class="isa-section-title">Hub Nacional de Secciones Estudiantiles</h2>
+          <p class="isa-section-lead">
+            Modelo descentralizado donde cada capítulo universitario administra de forma autónoma su directiva estudiantil, proyectos de investigación aplicada y agenda técnica.
+          </p>
+        </div>
+      </div>
+
+      <div class="isa-hub-banner isa-reveal">
+        <div class="isa-hub-banner-body">
+          <div>
+            <span class="isa-board-kicker">Red Académica Conectada con la Industria</span>
+            <h3>Semilleros de ingeniería con impacto real en planta</h3>
+            <p>
+              Nuestras secciones estudiantiles impulsan competencias internacionales de automatización, laboratorios abiertos de PLC/SCADA/IIoT y puentes directos de empleabilidad con empresas patrocinadoras.
+            </p>
+          </div>
+          <div class="isa-hub-metrics isa-tabular">
+            <div class="isa-hub-metric">
+              <strong>6</strong>
+              <span>Capítulos Universitarios Activos</span>
+            </div>
+            <div class="isa-hub-metric">
+              <strong>320+</strong>
+              <span>Estudiantes en Comités y Semilleros</span>
+            </div>
+            <div class="isa-hub-metric">
+              <strong>100%</strong>
+              <span>Micrositios con Gestión Autónoma</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="isa-media-shell isa-hub-banner-media">
+          <!-- WP MEDIA SRC: reemplazar por URL de Biblioteca de Medios (Encuentro Nacional de Secciones Estudiantiles ISA — 1000x680px) -->
+          <img
+            src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1000&q=80"
+            alt="Estudiantes de ingeniería trabajando en banco de pruebas electrónicas e instrumentación"
+            loading="lazy"
+            onerror="this.style.opacity='0';"
+          />
+        </figure>
+      </div>
+
+      <div class="isa-filter-bar isa-reveal">
+        <div class="isa-region-pills" role="group" aria-label="Filtrar secciones estudiantiles por región">
+          <button type="button" class="isa-region-btn is-active" data-region="all">Todas las Secciones</button>
+          <button type="button" class="isa-region-btn" data-region="centro">Bogotá y Centro</button>
+          <button type="button" class="isa-region-btn" data-region="nororiente">Santanderes y Caribe</button>
+          <button type="button" class="isa-region-btn" data-region="occidente">Antioquia, Eje y Suroccidente</button>
+        </div>
+        <span style="font-size: 0.84rem; color: var(--isa-muted); font-weight: 600;" class="isa-tabular" id="isaChapterCounter">Mostrando 6 capítulos activos</span>
+      </div>
+
+      <div class="isa-chapters-grid" id="isaChaptersGrid">
+        <!-- Capítulo 1 -->
+        <article class="isa-chapter-card" data-region="centro">
+          <figure class="isa-media-shell isa-chapter-photo">
+            <!-- WP MEDIA SRC: reemplazar por URL de Biblioteca de Medios (Foto real Capítulo Bogotá I — 800x475px) -->
+            <img
+              src="https://images.unsplash.com/photo-1581092335397-9583eb92d232?auto=format&fit=crop&w=800&q=80"
+              alt="Laboratorio universitario del Capítulo Bogotá I"
+              loading="lazy"
+              onerror="this.style.opacity='0';"
+            />
+            <figcaption class="isa-chapter-loc">
+              <span class="isa-chapter-loc-pin">
+                <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                Bogotá D.C. · Región Centro
+              </span>
+              <span class="isa-chapter-count-pill isa-tabular">68 miembros</span>
+            </figcaption>
+          </figure>
+          <div class="isa-chapter-body">
+            <div>
+              <h3 class="isa-chapter-title">Capítulo Universitario Bogotá I</h3>
+              <p class="isa-chapter-desc">Control avanzado de procesos, arquitectura IIoT y banco experimental de lazos industriales.</p>
+              <div class="isa-chapter-gov-list">
+                <span>Directiva Autónoma</span>
+                <span>3 Proyectos Activos</span>
+                <span>Agenda Propia</span>
+              </div>
+            </div>
+            <button type="button" class="isa-btn isa-btn-secondary isa-btn-sm js-open-chapter" data-chapter="bogota-1" style="width: 100%;">
+              Ir al Micrositio de la Sección
+              <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </button>
+          </div>
+        </article>
+
+        <!-- Capítulo 2 -->
+        <article class="isa-chapter-card" data-region="centro">
+          <figure class="isa-media-shell isa-chapter-photo">
+            <!-- WP MEDIA SRC: reemplazar por URL de Biblioteca de Medios (Foto real Capítulo Bogotá II — 800x475px) -->
+            <img
+              src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80"
+              alt="Sistemas embebidos e instrumentación del Capítulo Bogotá II"
+              loading="lazy"
+              onerror="this.style.opacity='0';"
+            />
+            <figcaption class="isa-chapter-loc">
+              <span class="isa-chapter-loc-pin">
+                <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                Bogotá D.C. · Región Centro
+              </span>
+              <span class="isa-chapter-count-pill isa-tabular">54 miembros</span>
+            </figcaption>
+          </figure>
+          <div class="isa-chapter-body">
+            <div>
+              <h3 class="isa-chapter-title">Capítulo Universitario Bogotá II</h3>
+              <p class="isa-chapter-desc">Instrumentación electrónica, robótica colaborativa y estándares de documentación ANSI/ISA-5.1.</p>
+              <div class="isa-chapter-gov-list">
+                <span>Directiva Autónoma</span>
+                <span>2 Proyectos Activos</span>
+                <span>Agenda Propia</span>
+              </div>
+            </div>
+            <button type="button" class="isa-btn isa-btn-secondary isa-btn-sm js-open-chapter" data-chapter="bogota-2" style="width: 100%;">
+              Ir al Micrositio de la Sección
+              <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </button>
+          </div>
+        </article>
+
+        <!-- Capítulo 3 -->
+        <article class="isa-chapter-card" data-region="nororiente">
+          <figure class="isa-media-shell isa-chapter-photo">
+            <!-- WP MEDIA SRC: reemplazar por URL de Biblioteca de Medios (Foto real Capítulo Santanderes — 800x475px) -->
+            <img
+              src="https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&w=800&q=80"
+              alt="Infraestructura de procesos energéticos Capítulo Santanderes"
+              loading="lazy"
+              onerror="this.style.opacity='0';"
+            />
+            <figcaption class="isa-chapter-loc">
+              <span class="isa-chapter-loc-pin">
+                <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                Bucaramanga · Nororiente
+              </span>
+              <span class="isa-chapter-count-pill isa-tabular">62 miembros</span>
+            </figcaption>
+          </figure>
+          <div class="isa-chapter-body">
+            <div>
+              <h3 class="isa-chapter-title">Capítulo Universitario Santanderes</h3>
+              <p class="isa-chapter-desc">Seguridad funcional SIS, transición energética e instrumentación aplicada a procesos petroquímicos.</p>
+              <div class="isa-chapter-gov-list">
+                <span>Directiva Autónoma</span>
+                <span>3 Proyectos Activos</span>
+                <span>Agenda Propia</span>
+              </div>
+            </div>
+            <button type="button" class="isa-btn isa-btn-secondary isa-btn-sm js-open-chapter" data-chapter="santanderes" style="width: 100%;">
+              Ir al Micrositio de la Sección
+              <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </button>
+          </div>
+        </article>
+
+        <!-- Capítulo 4 -->
+        <article class="isa-chapter-card" data-region="nororiente">
+          <figure class="isa-media-shell isa-chapter-photo">
+            <!-- WP MEDIA SRC: reemplazar por URL de Biblioteca de Medios (Foto real Capítulo Caribe — 800x475px) -->
+            <img
+              src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80"
+              alt="Comunicaciones industriales y ciberseguridad OT Capítulo Caribe"
+              loading="lazy"
+              onerror="this.style.opacity='0';"
+            />
+            <figcaption class="isa-chapter-loc">
+              <span class="isa-chapter-loc-pin">
+                <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                Barranquilla / Cartagena · Caribe
+              </span>
+              <span class="isa-chapter-count-pill isa-tabular">46 miembros</span>
+            </figcaption>
+          </figure>
+          <div class="isa-chapter-body">
+            <div>
+              <h3 class="isa-chapter-title">Capítulo Universitario Región Caribe</h3>
+              <p class="isa-chapter-desc">Redes inalámbricas ISA-100, ciberseguridad OT portuaria y sistemas de detección de fuego y gas.</p>
+              <div class="isa-chapter-gov-list">
+                <span>Directiva Autónoma</span>
+                <span>2 Proyectos Activos</span>
+                <span>Agenda Propia</span>
+              </div>
+            </div>
+            <button type="button" class="isa-btn isa-btn-secondary isa-btn-sm js-open-chapter" data-chapter="caribe" style="width: 100%;">
+              Ir al Micrositio de la Sección
+              <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </button>
+          </div>
+        </article>
+
+        <!-- Capítulo 5 -->
+        <article class="isa-chapter-card" data-region="occidente">
+          <figure class="isa-media-shell isa-chapter-photo">
+            <!-- WP MEDIA SRC: reemplazar por URL de Biblioteca de Medios (Foto real Capítulo Antioquia y Eje — 800x475px) -->
+            <img
+              src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=800&q=80"
+              alt="Investigación en Industria 4.0 y subestaciones digitales Capítulo Antioquia"
+              loading="lazy"
+              onerror="this.style.opacity='0';"
+            />
+            <figcaption class="isa-chapter-loc">
+              <span class="isa-chapter-loc-pin">
+                <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                Medellín / Eje Cafetero
+              </span>
+              <span class="isa-chapter-count-pill isa-tabular">52 miembros</span>
+            </figcaption>
+          </figure>
+          <div class="isa-chapter-body">
+            <div>
+              <h3 class="isa-chapter-title">Capítulo Antioquia &amp; Eje Cafetero</h3>
+              <p class="isa-chapter-desc">Subestaciones digitales IEC 61850, gemelos digitales y analítica operativa para manufactura 4.0.</p>
+              <div class="isa-chapter-gov-list">
+                <span>Directiva Autónoma</span>
+                <span>3 Proyectos Activos</span>
+                <span>Agenda Propia</span>
+              </div>
+            </div>
+            <button type="button" class="isa-btn isa-btn-secondary isa-btn-sm js-open-chapter" data-chapter="antioquia" style="width: 100%;">
+              Ir al Micrositio de la Sección
+              <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </button>
+          </div>
+        </article>
+
+        <!-- Capítulo 6 -->
+        <article class="isa-chapter-card" data-region="occidente">
+          <figure class="isa-media-shell isa-chapter-photo">
+            <!-- WP MEDIA SRC: reemplazar por URL de Biblioteca de Medios (Foto real Capítulo Suroccidente — 800x475px) -->
+            <img
+              src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80"
+              alt="Equipo estudiantil de automatización Capítulo Suroccidente"
+              loading="lazy"
+              onerror="this.style.opacity='0';"
+            />
+            <figcaption class="isa-chapter-loc">
+              <span class="isa-chapter-loc-pin">
+                <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                Cali · Región Suroccidente
+              </span>
+              <span class="isa-chapter-count-pill isa-tabular">44 miembros</span>
+            </figcaption>
+          </figure>
+          <div class="isa-chapter-body">
+            <div>
+              <h3 class="isa-chapter-title">Capítulo Universitario Suroccidente</h3>
+              <p class="isa-chapter-desc">Control por lotes ANSI/ISA-88, automatización agroindustrial y proyectos conjuntos universidad-empresa.</p>
+              <div class="isa-chapter-gov-list">
+                <span>Directiva Autónoma</span>
+                <span>2 Proyectos Activos</span>
+                <span>Agenda Propia</span>
+              </div>
+            </div>
+            <button type="button" class="isa-btn isa-btn-secondary isa-btn-sm js-open-chapter" data-chapter="suroccidente" style="width: 100%;">
+              Ir al Micrositio de la Sección
+              <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. NOSOTROS, JUNTA DIRECTIVA (AGOSTO 2026 -> 2027) Y DOCUMENTACIÓN ESAL -->
+  <section class="isa-section isa-section-alt" id="nosotros">
+    <div class="isa-container">
+      <div class="isa-section-head isa-reveal">
+        <div>
+          <span class="isa-eyebrow">Gobernanza y Transparencia Institucional</span>
+          <h2 class="isa-section-title">Nosotros y Dirección Ejecutiva</h2>
+        </div>
+      </div>
+
+      <div class="isa-about-grid isa-reveal">
+        <div class="isa-board-panel" id="junta-actual">
+          <svg class="isa-board-panel-bg" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="120" cy="120" r="105" stroke="#FFFFFF" stroke-width="1.5"/>
+            <circle cx="120" cy="120" r="70" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="4 4"/>
+            <circle cx="120" cy="120" r="35" stroke="#FFFFFF" stroke-width="1.5"/>
+          </svg>
+
+          <div>
+            <div class="isa-board-kicker">
+              <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+              Junta Directiva Actual · Transición 2026–2027
+            </div>
+            <h3>Dirección estratégica con proyección internacional</h3>
+            <p>
+              En cumplimiento de la <strong>Asamblea Extraordinaria del 14 de agosto de 2026</strong>, los miembros activos eligieron a <strong>Maximillian Kon como Presidente para el periodo 2027</strong>, consolidando el fortalecimiento de alianzas globales, el Hub de Secciones Estudiantiles y la oferta de acreditación técnica en el país.
+            </p>
+
+            <div class="isa-president-card">
+              <figure class="isa-media-shell isa-president-photo">
+                <!-- WP MEDIA SRC: reemplazar por URL de Biblioteca de Medios (Retrato oficial Maximillian Kon — 400x400px) -->
+                <img
+                  src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80"
+                  alt="Retrato corporativo Presidente Electo 2027 ISA Sección Colombia"
+                  loading="lazy"
+                  onerror="this.style.opacity='0';"
+                />
+              </figure>
+              <div>
+                <div style="font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--isa-blue-30); font-weight: 700;">Presidente Electo 2027</div>
+                <div style="font-size: 1.15rem; font-weight: 800; color: #FFFFFF; margin: 2px 0 4px;">Maximillian Kon</div>
+                <div style="font-size: 0.82rem; color: rgba(255,255,255,0.8);">Electo en Asamblea Extraordinaria (14 ago 2026) · Junta Directiva ISA Sección Colombia</div>
+              </div>
+            </div>
+          </div>
+
+          <div style="display: flex; flex-wrap: wrap; gap: 10px; position: relative; z-index: 1;">
+            <a href="/junta-actual/" class="isa-btn isa-btn-white isa-btn-sm">
+              Conocer Junta Completa
+              <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <a href="/actas-asamblea/" class="isa-btn isa-btn-ghost-light isa-btn-sm">Resolución Asamblea 2026</a>
+          </div>
+        </div>
+
+        <div class="isa-about-stack">
+          <div class="isa-gov-card">
+            <h3>Quiénes Somos</h3>
+            <p>
+              Representamos oficialmente en Colombia a la <em>International Society of Automation (ISA)</em>, organización técnica global sin ánimo de lucro dedicada a desarrollar los estándares que hacen del mundo industrial un entorno más seguro, eficiente y ciberseguro.
+            </p>
+            <a href="/quienes-somos/" class="isa-course-link" style="font-size: 0.84rem;">
+              Misión, visión y estatutos
+              <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+
+          <div class="isa-gov-card" id="historia">
+            <h3>Historia Institucional</h3>
+            <p>
+              Una trayectoria continua formando generaciones de ingenieros colombianos en control, instrumentación y seguridad funcional, liderando congresos internacionales y vinculando la academia nacional con estándares globales.
+            </p>
+            <a href="/historia-institucional/" class="isa-course-link" style="font-size: 0.84rem;">
+              Recorrer hitos históricos
+              <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+
+          <div class="isa-gov-card" id="esal">
+            <h3>Documentación ESAL (Régimen Tributario Especial)</h3>
+            <p>
+              Repositorio público de cumplimiento legal, estados financieros auditados y memorias anuales como Entidad Sin Ánimo de Lucro ante la DIAN y la comunidad.
+            </p>
+            <div class="isa-esal-grid">
+              <a href="/documentacion-esal/" class="isa-esal-btn">
+                <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                Informe de Gestión
+              </a>
+              <a href="/documentacion-esal/" class="isa-esal-btn">
+                <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+                Estados Financieros
+              </a>
+              <a href="/documentacion-esal/" class="isa-esal-btn">
+                <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg>
+                Certificados y Actas ESAL
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. MEMBRESÍA Y COMITÉS TÉCNICOS -->
+  <section class="isa-section" id="membresia">
+    <div class="isa-container isa-dual-grid isa-reveal">
+      <div class="isa-exec-box">
+        <span class="isa-eyebrow">Afiliación Internacional</span>
+        <h2 style="font-size: 1.65rem; margin-bottom: 10px;">Membresía ISA Global y Local</h2>
+        <p style="font-size: 0.93rem; color: var(--isa-muted);">
+          Impulse su carrera técnica con acceso directo a estándares normativos, publicaciones arbitradas y una comunidad global de expertos.
+        </p>
+
+        <ul class="isa-benefit-list">
+          <li>
+            <span class="isa-check-badge">
+              <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </span>
+            <span><strong>Beneficios Generales:</strong> Consulta en línea de normas ANSI/ISA, revista técnica <em>InTech</em>, plataforma global ISA Connect y descuentos preferenciales en toda la oferta de capacitación y certificaciones.</span>
+          </li>
+          <li>
+            <span class="isa-check-badge">
+              <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </span>
+            <span><strong>Networking y Liderazgo:</strong> Postulación a grupos de estándares, mentoría intergeneracional, ponencias técnicas y acceso prioritario al Congreso y Feria.</span>
+          </li>
+        </ul>
+
+        <div class="isa-transition-box" id="membresia-desempleados">
+          <h4>
+            <svg class="isa-icon" style="color: var(--isa-blue);" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="8.5" cy="7" r="4"></circle><polyline points="17 11 19 13 23 9"></polyline></svg>
+            Beneficios para Miembros Desempleados
+          </h4>
+          <p>
+            Programa solidario de continuidad profesional para miembros en transición laboral: exenciones especiales de renovación y vinculación con redes de empleabilidad industrial.
+          </p>
+        </div>
+
+        <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+          <a href="https://www.isa.org/membership" target="_blank" rel="noopener noreferrer" class="isa-btn isa-btn-primary isa-btn-sm">
+            Afiliarse en isa.org
+            <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+          </a>
+          <a href="/membresia-desempleados/" class="isa-btn isa-btn-secondary isa-btn-sm">Política de transición laboral</a>
+        </div>
+      </div>
+
+      <div class="isa-exec-box" id="comites">
+        <span class="isa-eyebrow">Voluntariado Especializado</span>
+        <h2 style="font-size: 1.65rem; margin-bottom: 10px;">Comités Técnicos ISA Colombia</h2>
+        <p style="font-size: 0.93rem; color: var(--isa-muted);">
+          Mesas permanentes de trabajo donde especialistas de la industria y la universidad co-diseñan la agenda académica y gremial del país.
+        </p>
+
+        <div class="isa-committee-card">
+          <h4>
+            <svg class="isa-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            Comité Educativo (Congreso y Feria)
+          </h4>
+          <p>
+            Dirección académica, evaluación de trabajos técnicos (<em>Call for Papers</em>), conferencias magistrales y articulación de la muestra tecnológica del Congreso Internacional y Feria ISA Colombia.
+          </p>
+        </div>
+
+        <div class="isa-committee-card">
+          <h4>
+            <svg class="isa-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+            Otros Comités y Grupos de Trabajo
+          </h4>
+          <p>
+            Comités especializados en Ciberseguridad Industrial, Normas y Estándares, Jóvenes Profesionales (<em>Young Professionals</em>), Membresías y Coordinación de Secciones Estudiantiles.
+          </p>
+        </div>
+
+        <div style="margin-top: 22px;">
+          <a href="/comites/" class="isa-btn isa-btn-secondary isa-btn-sm">
+            Postularse a un Comité Técnico
+            <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. NOTICIAS Y EVENTOS (FORMATO EDITORIAL LIMPIO) -->
+  <section class="isa-section isa-section-alt" id="noticias-eventos">
+    <div class="isa-container">
+      <div class="isa-section-head isa-reveal">
+        <div>
+          <span class="isa-eyebrow">Actualidad Institucional</span>
+          <h2 class="isa-section-title">Noticias y Próximos Eventos</h2>
+        </div>
+        <a href="/noticias-y-eventos/" class="isa-btn isa-btn-secondary isa-btn-sm">
+          Ver sala de prensa
+          <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+
+      <div class="isa-news-grid isa-reveal">
+        <article class="isa-news-card">
+          <figure class="isa-media-shell isa-news-photo">
+            <!-- WP MEDIA SRC: reemplazar por URL de Biblioteca de Medios (Fotografía Asamblea Extraordinaria — 800x500px) -->
+            <img
+              src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&w=800&q=80"
+              alt="Sesión directiva de la Asamblea Extraordinaria ISA Sección Colombia"
+              loading="lazy"
+              onerror="this.style.opacity='0';"
+            />
+          </figure>
+          <div class="isa-news-body">
+            <div>
+              <div class="isa-news-meta isa-tabular">Gobernanza · 14 Ago 2026</div>
+              <h3 class="isa-news-title">Maximillian Kon elegido Presidente 2027 en Asamblea Extraordinaria</h3>
+              <p class="isa-news-excerpt">La Junta Directiva definió los ejes estratégicos 2027 enfocados en alianzas corporativas globales y autonomía universitaria.</p>
+            </div>
+            <a href="#junta-actual" class="isa-course-link" style="font-size: 0.84rem;">
+              Leer comunicado oficial
+              <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="isa-news-card">
+          <figure class="isa-media-shell isa-news-photo">
+            <!-- WP MEDIA SRC: reemplazar por URL de Biblioteca de Medios (Auditorio Congreso y Feria ISA — 800x500px) -->
+            <img
+              src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80"
+              alt="Auditorio principal del Congreso y Feria Internacional de Automatización"
+              loading="lazy"
+              onerror="this.style.opacity='0';"
+            />
+          </figure>
+          <div class="isa-news-body">
+            <div>
+              <div class="isa-news-meta">Comité Educativo · Evento Insignia</div>
+              <h3 class="isa-news-title">Congreso y Feria de Automatización: Convocatoria Técnica y Comercial</h3>
+              <p class="isa-news-excerpt">Recepción abierta de casos de éxito en planta, ponencias normativas y reserva de espacios para patrocinadores internacionales.</p>
+            </div>
+            <a href="#comites" class="isa-course-link" style="font-size: 0.84rem;">
+              Conocer bases de participación
+              <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="isa-news-card">
+          <figure class="isa-media-shell isa-news-photo">
+            <!-- WP MEDIA SRC: reemplazar por URL de Biblioteca de Medios (Cohorte Diplomados / Capacitación — 800x500px) -->
+            <img
+              src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80"
+              alt="Sesión de formación especializada en normas industriales ISA"
+              loading="lazy"
+              onerror="this.style.opacity='0';"
+            />
+          </figure>
+          <div class="isa-news-body">
+            <div>
+              <div class="isa-news-meta">Capacitación · Cohortes Abiertas</div>
+              <h3 class="isa-news-title">Inscripciones activas en Ciberseguridad 62443, Control Batch (ISA-88) y SIS</h3>
+              <p class="isa-news-excerpt">Tarifas especiales para miembros ISA activos, secciones estudiantiles y planes corporativos para equipos de ingeniería.</p>
+            </div>
+            <a href="#capacitacion" class="isa-course-link" style="font-size: 0.84rem;">
+              Explorar programas activos
+              <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. FOOTER EJECUTIVO CON VERSIÓN NEGATIVA AUTORIZADA DEL LOGOTIPO ISA -->
+  <footer class="isa-footer">
+    <div class="isa-container">
+      <div class="isa-footer-grid">
+        <div>
+          <a href="#" class="isa-footer-brand" aria-label="ISA Sección Colombia">
+            <span class="isa-footer-brand-mark">
+              <!-- WP MEDIA SRC: Versión negativa autorizada del logotipo ISA para fondos oscuros -->
+              <svg width="54" height="52" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logotipo ISA versión negativa">
+                <path d="M13.5 45.5C6.2 33.8 9.8 17.6 22.8 10.6C26.4 8.7 30.3 7.8 34.2 7.8C25.4 11.4 18.8 19.6 17.6 29.5C16.9 35.2 18.1 40.9 20.8 45.8C18.1 46.2 15.6 46.1 13.5 45.5Z" fill="#FFFFFF" fill-opacity="0.42"/>
+                <path d="M36.5 7.6C49.6 8.4 60.2 18.5 61.4 31.6C61.8 35.6 61.1 39.6 59.5 43.1C58.8 33.4 52.8 24.4 43.4 20.1C38.4 17.8 32.9 17.2 27.6 18.2C29.9 13.1 33.1 9.4 36.5 7.6Z" fill="#FFFFFF" fill-opacity="0.72"/>
+                <path d="M58.2 45.6C51.6 56.8 37.4 61.6 24.8 56.6C20.2 54.8 16.4 51.8 13.8 48.1C22.6 52.2 33.4 52.1 42.4 47.2C47.4 44.5 51.4 40.3 53.8 35.3C56.5 38.6 58.1 42.1 58.2 45.6Z" fill="#FFFFFF"/>
+                <text x="35.5" y="40.5" fill="#FFFFFF" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="19.5" font-weight="800" text-anchor="middle" letter-spacing="0.4">ISA</text>
+                <text x="59.5" y="55.5" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="5.2" font-weight="700" letter-spacing="0.2">TM</text>
+              </svg>
+            </span>
+            <span style="display: flex; flex-direction: column; line-height: 1.15; border-left: 1px solid rgba(166,188,207,0.28); padding-left: 14px;">
+              <span style="font-size: 0.66rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--isa-blue-30);">Sección Oficial</span>
+              <span style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1rem; font-weight: 800; color: #FFFFFF;">COLOMBIA</span>
+            </span>
+          </a>
+          <p class="isa-footer-desc">
+            Impulsando la excelencia técnica, la adopción de estándares internacionales y el desarrollo profesional de la ingeniería de automatización en Colombia.
+          </p>
+        </div>
+
+        <div class="isa-footer-col">
+          <h4>Nosotros</h4>
+          <ul>
+            <li><a href="#nosotros">Quiénes Somos</a></li>
+            <li><a href="#junta-actual">Junta Actual (2026–2027)</a></li>
+            <li><a href="#historia">Historia Institucional</a></li>
+            <li><a href="#esal">Documentación ESAL</a></li>
+          </ul>
+        </div>
+
+        <div class="isa-footer-col">
+          <h4>Capacitación y Membresía</h4>
+          <ul>
+            <li><a href="#capacitacion" data-jump-tab="diplomados">Diplomados Normativos</a></li>
+            <li><a href="#capacitacion" data-jump-tab="agenda">Agenda Académica</a></li>
+            <li><a href="#capacitacion" data-jump-tab="certificaciones">Certificaciones (CCST, CAP, SIS)</a></li>
+            <li><a href="#membresia-desempleados">Miembros Desempleados</a></li>
+            <li>
+              <a href="https://www.isa.org" target="_blank" rel="noopener noreferrer">
+                Portal Global isa.org
+                <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="isa-footer-col">
+          <h4>Comunidad y Alianzas</h4>
+          <ul>
+            <li><a href="#secciones-estudiantiles">Hub Secciones Estudiantiles</a></li>
+            <li><a href="#comites">Comité Educativo (Congreso y Feria)</a></li>
+            <li><a href="#comites">Otros Comités Técnicos</a></li>
+            <li><a href="#patrocinadores">Patrocinadores y Colaboradores</a></li>
+            <li><a href="#noticias-eventos">Noticias y Eventos</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="isa-footer-bottom">
+        <span>© 2026–2027 ISA Sección Colombia · Entidad Sin Ánimo de Lucro (ESAL). Todos los derechos reservados.</span>
+        <span>Identidad visual conforme a lineamientos de International Society of Automation (Pantone 541C).</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 11. MODAL EJECUTIVO DE VISTA PREVIA: FICHA AUTÓNOMA DE SECCIÓN ESTUDIANTIL -->
+  <div class="isa-modal-backdrop" id="isaChapterModal" role="dialog" aria-modal="true" aria-labelledby="isaModalTitle" aria-hidden="true">
+    <div class="isa-modal-dialog">
+      <div class="isa-modal-head">
+        <div>
+          <span class="isa-board-kicker" id="isaModalRegion" style="margin-bottom: 4px;">Vista Previa de Gobernanza Autónoma</span>
+          <h3 id="isaModalTitle">Capítulo Estudiantil</h3>
+        </div>
+        <button type="button" class="isa-modal-close" id="isaModalClose" aria-label="Cerrar vista previa">
+          <svg class="isa-icon" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+
+      <div class="isa-modal-body">
+        <p id="isaModalSummary" style="font-size: 0.9rem; color: var(--isa-body);"></p>
+
+        <div class="isa-modal-grid">
+          <div class="isa-modal-block">
+            <h4>Junta Directiva Estudiantil</h4>
+            <ul class="isa-modal-list" id="isaModalBoard"></ul>
+          </div>
+          <div class="isa-modal-block">
+            <h4>Proyectos Aplicados Activos</h4>
+            <ul class="isa-modal-list" id="isaModalProjects"></ul>
+          </div>
+        </div>
+
+        <div class="isa-modal-block" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px;">
+          <div>
+            <h4 style="margin-bottom: 4px;">Próxima Actividad del Capítulo</h4>
+            <div id="isaModalEvent" style="font-size: 0.86rem; font-weight: 600; color: var(--isa-heading);"></div>
+          </div>
+          <span id="isaModalAdvisor" style="font-size: 0.78rem; font-weight: 600; color: var(--isa-muted);"></span>
+        </div>
+      </div>
+
+      <div class="isa-modal-foot">
+        <span style="font-size: 0.78rem; color: var(--isa-muted);">Cada sección administra de forma autónoma su página en WordPress.</span>
+        <a href="/secciones-estudiantiles/" id="isaModalLink" class="isa-btn isa-btn-primary isa-btn-sm">
+          Abrir Micrositio Completo
+          <svg class="isa-icon isa-icon-sm" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  (function () {
+    const wrapper = document.querySelector('.isa-col-wrapper');
+    if (!wrapper) return;
+
+    wrapper.classList.add('isa-js-ready');
+
+    // Utilidad para normalizar texto sin tildes en el buscador instantáneo
+    function normalizeText(str) {
+      return (str || '')
+        .toLowerCase()
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '');
+    }
+
+    // 1. Menú móvil responsive
+    const mobileBtn = wrapper.querySelector('#isaMobileBtn');
+    const mainNav = wrapper.querySelector('#isaMainNav');
+
+    if (mobileBtn && mainNav) {
+      mobileBtn.addEventListener('click', function () {
+        const isOpen = mainNav.classList.toggle('is-open');
+        mobileBtn.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      mainNav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          mainNav.classList.remove('is-open');
+          mobileBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+
+    // 2. Catálogo de Capacitación: Pestañas + Buscador Instantáneo por Norma/Tema
+    const tabBtns = wrapper.querySelectorAll('.isa-tab-btn');
+    const courseCards = wrapper.querySelectorAll('#isaTrainingGrid .isa-course-card');
+    const searchInput = wrapper.querySelector('#isaCourseSearch');
+    const searchClear = wrapper.querySelector('#isaCourseClear');
+    const courseCount = wrapper.querySelector('#isaCourseCount');
+    const emptyState = wrapper.querySelector('#isaTrainingEmpty');
+    const resetSearchBtn = wrapper.querySelector('#isaResetSearch');
+
+    let activeCategory = 'all';
+    let activeQuery = '';
+
+    function updateTrainingCatalog() {
+      let visible = 0;
+
+      tabBtns.forEach(function (btn) {
+        const isMatch = btn.getAttribute('data-filter') === activeCategory;
+        btn.classList.toggle('is-active', isMatch);
+        btn.setAttribute('aria-selected', String(isMatch));
+      });
+
+      courseCards.forEach(function (card) {
+        const cat = card.getAttribute('data-category');
+        const categoryMatch = activeCategory === 'all' || cat === activeCategory;
+        const textMatch = !activeQuery || normalizeText(card.textContent).indexOf(activeQuery) !== -1;
+        const show = categoryMatch && textMatch;
+
+        card.classList.toggle('is-hidden', !show);
+        if (show) visible++;
+      });
+
+      if (searchClear) {
+        searchClear.classList.toggle('is-visible', activeQuery.length > 0);
+      }
+
+      if (emptyState) {
+        emptyState.classList.toggle('is-visible', visible === 0);
+      }
+
+      if (courseCount) {
+        courseCount.textContent =
+          visible === 1
+            ? 'Mostrando 1 programa técnico activo'
+            : 'Mostrando ' + visible + ' programas técnicos activos';
+      }
+    }
+
+    tabBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        activeCategory = btn.getAttribute('data-filter') || 'all';
+        updateTrainingCatalog();
+      });
+    });
+
+    if (searchInput) {
+      searchInput.addEventListener('input', function () {
+        activeQuery = normalizeText(searchInput.value.trim());
+        updateTrainingCatalog();
+      });
+    }
+
+    if (searchClear && searchInput) {
+      searchClear.addEventListener('click', function () {
+        searchInput.value = '';
+        activeQuery = '';
+        updateTrainingCatalog();
+        searchInput.focus();
+      });
+    }
+
+    if (resetSearchBtn && searchInput) {
+      resetSearchBtn.addEventListener('click', function () {
+        searchInput.value = '';
+        activeQuery = '';
+        activeCategory = 'all';
+        updateTrainingCatalog();
+      });
+    }
+
+    wrapper.querySelectorAll('[data-jump-tab]').forEach(function (jumpLink) {
+      jumpLink.addEventListener('click', function () {
+        const targetTab = jumpLink.getAttribute('data-jump-tab');
+        if (targetTab) {
+          activeCategory = targetTab;
+          if (searchInput) searchInput.value = '';
+          activeQuery = '';
+          updateTrainingCatalog();
+        }
+      });
+    });
+
+    // 3. Filtro Regional en el Hub de Secciones Estudiantiles
+    const regionBtns = wrapper.querySelectorAll('.isa-region-btn');
+    const chapterCards = wrapper.querySelectorAll('#isaChaptersGrid .isa-chapter-card');
+    const chapterCounter = wrapper.querySelector('#isaChapterCounter');
+
+    regionBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        const selectedRegion = btn.getAttribute('data-region');
+        let visibleCount = 0;
+
+        regionBtns.forEach(function (b) {
+          b.classList.toggle('is-active', b === btn);
+        });
+
+        chapterCards.forEach(function (card) {
+          const region = card.getAttribute('data-region');
+          const show = selectedRegion === 'all' || region === selectedRegion;
+          card.classList.toggle('is-hidden', !show);
+          if (show) visibleCount++;
+        });
+
+        if (chapterCounter) {
+          chapterCounter.textContent =
+            visibleCount === 1
+              ? 'Mostrando 1 capítulo activo'
+              : 'Mostrando ' + visibleCount + ' capítulos activos';
+        }
+      });
+    });
+
+    // 4. Modal Ligero de Vista Previa de Micrositio Estudiantil Autónomo
+    const chaptersData = {
+      'bogota-1': {
+        region: 'Bogotá D.C. · Región Centro · 68 Miembros Activos',
+        title: 'Sección Estudiantil — Capítulo Universitario Bogotá I',
+        summary: 'Micrositio autónomo gestionado por la junta estudiantil del capítulo, enfocado en control regulatorio avanzado, arquitectura IIoT y competencias nacionales de instrumentación.',
+        board: ['Presidencia Estudiantil: Valeria Gómez (Ing. Electrónica)', 'Vicepresidencia: Mateo Castañeda (Ing. Automatización)', 'Dirección de Proyectos: Santiago Ruiz'],
+        projects: ['Planta piloto multivariable con telemetría OPC UA', 'Implementación de diagramación normativa ANSI/ISA-5.1', 'Semillero preparatorio para reto internacional ISA'],
+        event: 'Taller Práctico de Sintonización de Lazos PID · Próximo mes',
+        advisor: 'Faculty Advisor acreditado ISA Colombia',
+        url: '/secciones-estudiantiles/capitulo-bogota-1/'
+      },
+      'bogota-2': {
+        region: 'Bogotá D.C. · Región Centro · 54 Miembros Activos',
+        title: 'Sección Estudiantil — Capítulo Universitario Bogotá II',
+        summary: 'Capítulo universitario autónomo orientado a robótica industrial, integración PLC/SCADA y formación temprana en estándares de automatización.',
+        board: ['Presidencia Estudiantil: Camila Herrera (Ing. Mecatrónica)', 'Vicepresidencia: Nicolás Pardo (Ing. Control)', 'Coordinación Académica: Laura Méndez'],
+        projects: ['Celda robótica colaborativa supervisada vía SCADA', 'Guía abierta de simbología P&ID para laboratorios'],
+        event: 'Jornada Técnica de Instrumentación Industrial en Campus',
+        advisor: 'Faculty Advisor acreditado ISA Colombia',
+        url: '/secciones-estudiantiles/capitulo-bogota-2/'
+      },
+      'santanderes': {
+        region: 'Bucaramanga · Región Nororiente · 62 Miembros Activos',
+        title: 'Sección Estudiantil — Capítulo Universitario Santanderes',
+        summary: 'Espacio autónomo con fuerte vinculación al sector energético y de refinación, centrado en seguridad funcional SIS y transición energética.',
+        board: ['Presidencia Estudiantil: Andrés Villamizar (Ing. Electrónica)', 'Vicepresidencia: Daniela Serrano (Ing. Química)', 'Dirección Técnica: Julián Cala'],
+        projects: ['Simulación de funciones instrumentadas de seguridad (IEC 61511)', 'Monitoreo energético en microrredes universitarias', 'Ciclo de visitas técnicas industriales'],
+        event: 'Foro Universitario de Seguridad Funcional y Transición Energética',
+        advisor: 'Faculty Advisor acreditado ISA Colombia',
+        url: '/secciones-estudiantiles/capitulo-santanderes/'
+      },
+      'caribe': {
+        region: 'Barranquilla / Cartagena · Región Caribe · 46 Miembros Activos',
+        title: 'Sección Estudiantil — Capítulo Universitario Región Caribe',
+        summary: 'Capítulo con gobernanza propia enfocado en comunicaciones industriales inalámbricas, infraestructura portuaria y ciberseguridad OT.',
+        board: ['Presidencia Estudiantil: Esteban Vergara (Ing. Electrónica)', 'Vicepresidencia: Mariana Salcedo (Ing. Sistemas)', 'Coordinación de Eventos: Carlos Ariza'],
+        projects: ['Banco de pruebas de segmentación OT bajo ISA/IEC 62443', 'Red de sensores inalámbricos industriales ISA-100'],
+        event: 'Seminario Regional de Ciberseguridad en Infraestructura Crítica',
+        advisor: 'Faculty Advisor acreditado ISA Colombia',
+        url: '/secciones-estudiantiles/capitulo-caribe/'
+      },
+      'antioquia': {
+        region: 'Medellín / Eje Cafetero · Occidente · 52 Miembros Activos',
+        title: 'Sección Estudiantil — Capítulo Antioquia & Eje Cafetero',
+        summary: 'Micrositio autónomo dedicado a subestaciones digitales IEC 61850, manufactura inteligente e integración IT/OT.',
+        board: ['Presidencia Estudiantil: Simón Restrepo (Ing. Control)', 'Vicepresidencia: Manuela Giraldo (Ing. Eléctrica)', 'Líder de Semilleros: Tomás Ocampo'],
+        projects: ['Laboratorio de mensajería GOOSE en subestaciones digitales', 'Gemelo digital para línea flexible de manufactura 4.0', 'Mentoría con ingenieros CAP certificados'],
+        event: 'Encuentro Universitario de Industria 4.0 y Subestaciones Digitales',
+        advisor: 'Faculty Advisor acreditado ISA Colombia',
+        url: '/secciones-estudiantiles/capitulo-antioquia/'
+      },
+      'suroccidente': {
+        region: 'Cali · Región Suroccidente · 44 Miembros Activos',
+        title: 'Sección Estudiantil — Capítulo Universitario Suroccidente',
+        summary: 'Capítulo estudiantil autónomo especializado en procesos por lotes ANSI/ISA-88 y modernización tecnológica agroindustrial.',
+        board: ['Presidencia Estudiantil: Sofía Caicedo (Ing. Mecatrónica)', 'Vicepresidencia: Juan José Mina (Ing. Electrónica)', 'Dirección de Alianzas: Alejandro Paz'],
+        projects: ['Modelado modular ANSI/ISA-88 para biorreactores piloto', 'Automatización eficiente en procesos agroindustriales'],
+        event: 'Workshop Regional de Control Batch y Normativa ISA-88',
+        advisor: 'Faculty Advisor acreditado ISA Colombia',
+        url: '/secciones-estudiantiles/capitulo-suroccidente/'
+      }
+    };
+
+    const modal = wrapper.querySelector('#isaChapterModal');
+    const modalClose = wrapper.querySelector('#isaModalClose');
+    const modalRegion = wrapper.querySelector('#isaModalRegion');
+    const modalTitle = wrapper.querySelector('#isaModalTitle');
+    const modalSummary = wrapper.querySelector('#isaModalSummary');
+    const modalBoard = wrapper.querySelector('#isaModalBoard');
+    const modalProjects = wrapper.querySelector('#isaModalProjects');
+    const modalEvent = wrapper.querySelector('#isaModalEvent');
+    const modalAdvisor = wrapper.querySelector('#isaModalAdvisor');
+    const modalLink = wrapper.querySelector('#isaModalLink');
+    let lastTrigger = null;
+
+    function fillList(ulEl, items) {
+      if (!ulEl) return;
+      ulEl.innerHTML = '';
+      items.forEach(function (txt) {
+        const li = document.createElement('li');
+        li.textContent = '• ' + txt;
+        ulEl.appendChild(li);
+      });
+    }
+
+    function openChapterModal(key, triggerEl) {
+      const data = chaptersData[key];
+      if (!data || !modal) return;
+
+      lastTrigger = triggerEl || null;
+      modalRegion.textContent = data.region;
+      modalTitle.textContent = data.title;
+      modalSummary.textContent = data.summary;
+      fillList(modalBoard, data.board);
+      fillList(modalProjects, data.projects);
+      modalEvent.textContent = data.event;
+      modalAdvisor.textContent = data.advisor;
+      modalLink.setAttribute('href', data.url);
+
+      modal.classList.add('is-open');
+      modal.setAttribute('aria-hidden', 'false');
+      if (modalClose) modalClose.focus();
+    }
+
+    function closeChapterModal() {
+      if (!modal) return;
+      modal.classList.remove('is-open');
+      modal.setAttribute('aria-hidden', 'true');
+      if (lastTrigger) lastTrigger.focus();
+    }
+
+    wrapper.querySelectorAll('.js-open-chapter').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        openChapterModal(btn.getAttribute('data-chapter'), btn);
+      });
+    });
+
+    if (modalClose) {
+      modalClose.addEventListener('click', closeChapterModal);
+    }
+
+    if (modal) {
+      modal.addEventListener('click', function (e) {
+        if (e.target === modal) closeChapterModal();
+      });
+    }
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && modal && modal.classList.contains('is-open')) {
+        closeChapterModal();
+      }
+    });
+
+    // 5. Revelado sutil al hacer scroll (IntersectionObserver)
+    const revealEls = wrapper.querySelectorAll('.isa-reveal');
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver(
+        function (entries, observer) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.08, rootMargin: '0px 0px -30px 0px' }
+      );
+
+      revealEls.forEach(function (el) {
+        io.observe(el);
+      });
+    } else {
+      revealEls.forEach(function (el) {
+        el.classList.add('is-visible');
+      });
+    }
+  })();
+</script>
+<!-- FIN BLOQUE WORDPRESS -->
+
+</body>
+</html>
